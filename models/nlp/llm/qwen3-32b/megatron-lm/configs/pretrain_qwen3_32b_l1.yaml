@@ -1,0 +1,63 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+schema_version: 1
+run_id: ${RUN_ID:-qwen3_32b_L1}
+script: L1.sh
+
+model:
+  base: ./model.yaml
+  # 16×BI-V150（32GB/卡）放不下完整 64L：TP×PP×DP≡16 使每卡参数固定为 2.05B，
+  # 64L 的 bf16 参数+梯度+fp32 主权重+Adam 动量峰值 31.8GB，OOM 于优化器状态初始化，
+  # 换 DP2/降 seq/expandable_segments/fp8 动量都救不回来。按既有惯例只缩层数到 40L
+  # （hidden/FFN/GQA/seq 全部保真）：峰值 29.3GB。
+  num_layers: 40
+
+runtime:
+  backend: megatron_cli
+
+  training:
+    train_steps: ${TRAIN_STEPS:-100}
+    sequence_length: 4096
+    micro_batch_size: 1
+    global_batch_size: 16
+    learning_rate: 3.0e-4
+    weight_decay: 0.1
+    precision: bf16
+    # 32B@32GiB 下 num-layers=1 会 OOM，按 stage 整块重计算。
+    recompute: full
+    recompute_method: block
+
+  parallel:
+    tensor: 4
+    pipeline: 4
+    context: 1
+
+  distributed:
+    gpus_per_node: 16
+    num_nodes: 1
+    master_addr: ${MASTER_ADDR:-127.0.0.1}
+    master_port: ${MASTER_PORT:-54321}
+
+  data:
+    # Text models use the RedPajama document dataset unless mock data is enabled.
+    dataset: ${DATASET}
+    tokenizer_path: ${TOKENIZER_PATH}
+    tokenizer_type: ${TOKENIZER_TYPE:-HuggingFaceTokenizer}
+    vocab_file: ${TOKENIZER_PATH}/vocab.json
+    merge_file: ${TOKENIZER_PATH}/merges.txt
+    vocab_from_tokenizer: true
+    mock_data: ${USE_MOCK_DATA:-false}
+
+  kernel:
+    transformer_impl: transformer_engine
+    flash_attention: true
+    sequence_parallel: true
+
+  backend_options:
+    use_distributed_optimizer: true
+    no_create_attention_mask_in_dataloader: true
+    eval_interval: 2000
+    cross_entropy_loss_fusion: true
+    ixte_fused_norm_residual: true
+    ixte_fused_rope: true
+    ixte_fused_vocab_embedding: true
