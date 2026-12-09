@@ -81,6 +81,8 @@
 | [Qwen3-4B Reward](models/nlp/llm/qwen3-4b/llamafactory)        | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
 | [Qwen3-4B SWIFT](models/nlp/llm/qwen3-4b/ms-swift)             | SWIFT              | Qwen3-4B-Base            | 5.0.0     |
 | [Qwen3-8B](models/nlp/llm/qwen3-8b/verl)                       | verl               | qwen3-8b                 | 4.3.0     |
+| [Qwen3-8B Full SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
+| [Qwen3-8B LoRA SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
 | [Yi-6B](models/nlp/llm/yi-6b/pytorch)                          | DeepSpeed          | Yi-6B                    | 4.2.0     |
 | [Yi-1.5-6B](models/nlp/llm/yi-1.5-6b/pytorch)                  | DeepSpeed          | Yi-1.5-6B                | 4.2.0     |
 | [Yi-VL-6B](models/nlp/llm/yi-vl-6b/pytorch)                    | LLaMA-Factory      | Yi-VL-6B-hf              | 4.2.0     |
@@ -409,6 +411,8 @@
 | [Qwen3-VL-4B Full SFT](models/multimodal/vision-language_model/qwen3-vl-4b/llamafactory)           | LLaMA-Factory | mllm_demo  | 4.4.0     |
 | [Qwen3-VL-4B SFT](models/multimodal/vision-language_model/qwen3-vl-4b/llamafactory)                | LLaMA-Factory | mllm_demo  | 4.4.0     |
 | [Qwen3-VL-4B DPO](models/multimodal/vision-language_model/qwen3-vl-4b/llamafactory)                | LLaMA-Factory | rlhf_v     | 4.4.0     |
+| [Qwen3-VL-8B Full SFT](models/multimodal/vision-language_model/qwen3-vl-8b/llamafactory)          | LLaMA-Factory | mllm_demo  | dev-only  |
+| [Qwen3-VL-8B LoRA SFT](models/multimodal/vision-language_model/qwen3-vl-8b/llamafactory)          | LLaMA-Factory | mllm_demo  | dev-only  |
 | [Stable Diffusion 1.4](models/multimodal/diffusion_model/stable-diffusion-1.4/pytorch)             | PyTorch   | pokemon-images | 3.0.0     |
 | [Stable Diffusion 1.5](models/multimodal/diffusion_model/stable-diffusion-1.5/pytorch)             | PyTorch   | pokemon-images | 4.1.1     |
 | [Stable Diffusion 2.1](models/multimodal/diffusion_model/stable-diffusion-2.1/pytorch)             | PyTorch   | pokemon-images | 4.1.1     |

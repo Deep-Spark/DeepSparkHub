@@ -1,0 +1,7 @@
+# Python packages required by the LLaMA-Factory recipe.
+# The DeepSparkHub validation container may already provide pinned builds.
+llamafactory
+transformers
+peft
+accelerate
+deepspeed
