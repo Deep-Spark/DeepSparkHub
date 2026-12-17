@@ -10,7 +10,7 @@ The default recipes run 30 optimization steps on at most 1,000 samples. They are
 
 | GPU     | [IXUCA SDK](https://gitee.com/deep-spark/deepspark#%E5%A4%A9%E6%95%B0%E6%99%BA%E7%AE%97%E8%BD%AF%E4%BB%B6%E6%A0%88-ixuca) | Release  |
 | :-----: | :-----: | :-----: |
-| BI-V150 | To be validated in the target container | dev-only |
+| BI-V150 | 5.0.0 | 26.12 |
 
 ## Model Preparation
 
