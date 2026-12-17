@@ -8063,6 +8063,30 @@
             "github_branch": "",
             "github_path": "",
             "priority": "P4"
+        },
+        {
+            "model_name": "qwen3.5-35b-a3b-grpo",
+            "framework": "verl",
+            "release_version": "26.12",
+            "release_sdk": "5.0.0",
+            "release_gpgpu": "BI-V150",
+            "latest_sdk": "",
+            "latest_gpgpu": "",
+            "category": "nlp/llm",
+            "toolbox": "verl",
+            "mdims": "",
+            "dataset": "GSM8K",
+            "license": "Apache-2.0",
+            "model_path": "deepsparkhub/models/nlp/llm/qwen3.5-35b-a3b/verl/",
+            "readme_file": "deepsparkhub/models/nlp/llm/qwen3.5-35b-a3b/verl/README.md",
+            "bitbucket_repo": "",
+            "bitbucket_branch": "",
+            "bitbucket_path": "",
+            "develop_owner": "",
+            "github_repo": "",
+            "github_branch": "",
+            "github_path": "",
+            "priority": "P4"
         }
     ]
 }
