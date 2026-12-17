@@ -1,0 +1,9 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+
+# Python packages required by the Megatron-Bridge PEFT recipe.
+# The validation environment must also provide ixmegatron, megatron-bridge and llm_train_bench.
+torch
+transformer_engine
+megatron-bridge
+peft

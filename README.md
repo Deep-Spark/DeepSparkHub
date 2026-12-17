@@ -29,7 +29,11 @@
 | [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | ADGEN & chatglm3-6b      | 4.2.0     |
 | [DeepSeekMoE](models/nlp/llm/deepseek-moe/pytorch)             | ColossalAI         | deepseek-moe-16b-base    | 4.2.0     |
 | [DeepSeek-LLM-7B](models/nlp/llm/deepseek-llm-7b/verl)         | verl               | deepseek-llm-7b-chat     | 4.3.0     |
+| [DeepSeek-V3 Pretrain](models/nlp/llm/deepseek-v3/megatron-lm)       | Megatron-LM        | DeepSeek-V3              | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/megatron-bridge) | Megatron-Bridge    | DeepSeek-V4-Flash        | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/llamafactory) | LLaMA-Factory      | DeepSeek-V4-Flash        | 5.0.0     |
 | [GLM-4](models/nlp/llm/glm-4/pytorch)                          | Torchrun           | glm-4-9b-chat            | 4.2.0     |
+| [GLM-4.7 SFT](models/nlp/llm/glm-4.7/llamafactory)               | LLaMA-Factory      | GLM-4.7-Flash            | 5.0.0     |
 | [Gemma-2-2B-IT](models/nlp/llm/gemma-2-2b-it/verl)             | verl               | gemma-2-2b-it            | 4.3.0     |
 | [Llama-7B](models/nlp/llm/llama-7b/pytorch)                    | ColossalAI         | llama-7b-hf              | 3.1.0     |
 | [Llama2-7B](models/nlp/llm/llama2-7b/pytorch)                  | Megatron-DeepSpeed | Bookcorpus               | 3.1.0     |

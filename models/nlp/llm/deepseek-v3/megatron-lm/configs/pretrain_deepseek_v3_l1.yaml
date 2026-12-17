@@ -1,0 +1,65 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+schema_version: 1
+run_id: ${RUN_ID:-deepseek_v3_L1}
+script: pretrain_deepseek_v3_l1.sh
+
+model:
+  base: ./model.yaml
+  # A single 16-GPU node cannot hold the full 61-layer / H7168 / 256-expert
+  # model. Scale the shape down proportionally for the benchmark.
+  num_layers: 16
+  hidden_size: 2048
+  ffn_hidden_size: 8192
+  attention:
+    num_heads: 16
+    q_lora_rank: 512
+    kv_lora_rank: 256
+  moe:
+    num_experts: 64
+    router_topk: 6
+    ffn_hidden_size: 1024
+    shared_expert_intermediate_size: 1024
+    layer_freq: [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  # The original shell case does not enable MTP.
+  mtp:
+    num_layers: 0
+
+runtime:
+  backend: megatron_cli
+
+  training:
+    train_steps: ${TRAIN_STEPS:-30}
+    sequence_length: 2048
+    micro_batch_size: 1
+    global_batch_size: 16
+    learning_rate: 3.0e-4
+    precision: bf16
+
+  parallel:
+    tensor: 2
+    pipeline: 1
+    context: 1
+    expert: 8
+    expert_tensor: 1
+
+  distributed:
+    gpus_per_node: 16
+    num_nodes: 1
+    master_addr: ${MASTER_ADDR:-127.0.0.1}
+    master_port: ${MASTER_PORT:-54341}
+
+  data:
+    dataset: ${DATASET}
+    tokenizer_path: ${TOKENIZER_PATH}
+    tokenizer_type: ${TOKENIZER_TYPE:-HuggingFaceTokenizer}
+    mock_data: ${USE_MOCK_DATA:-false}
+
+  kernel:
+    transformer_impl: transformer_engine
+    flash_attention: true
+    sequence_parallel: true
+
+  backend_options:
+    use_distributed_optimizer: true
+    no_create_attention_mask_in_dataloader: true
