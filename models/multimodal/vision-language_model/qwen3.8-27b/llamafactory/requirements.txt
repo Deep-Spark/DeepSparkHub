@@ -1,0 +1,10 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+
+# Python packages required by the LLaMA-Factory recipe.
+# The DeepSparkHub validation container may already provide pinned builds.
+llamafactory
+transformers
+peft
+accelerate
+deepspeed
