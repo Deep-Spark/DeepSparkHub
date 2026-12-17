@@ -1,0 +1,6 @@
+# Python packages required by the Megatron pretrain recipe.
+# The validation environment must also provide the approved ixmegatron and
+# llm_train_bench builds; pin those public releases before final publication.
+torch
+transformer_engine
+megatron-lm

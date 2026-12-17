@@ -1,0 +1,28 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+schema_version: 1
+model_id: llama2_13b
+family: llama2
+
+source:
+  hf_model_id: meta-llama/Llama-2-13b-hf
+
+# Full Llama2-13B shape, multi-head attention (no GQA). A job that needs a
+# smaller recipe overrides the fields it changes inside its own model section.
+num_layers: 40
+hidden_size: 5120
+ffn_hidden_size: 13824
+vocab_size: 32000
+max_position_embeddings: 4096
+
+attention:
+  num_heads: 40
+
+position_embedding_type: rope
+rotary_base: 10000
+normalization: RMSNorm
+normalization_epsilon: 1.0e-5
+gated_linear_unit: true
+add_bias_linear: false
+untie_embeddings_and_output_weights: true
+make_vocab_size_divisible_by: 64

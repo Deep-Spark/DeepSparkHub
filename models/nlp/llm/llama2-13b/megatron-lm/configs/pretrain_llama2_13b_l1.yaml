@@ -1,0 +1,56 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+schema_version: 1
+run_id: ${RUN_ID:-llama2_13b_L1}
+script: pretrain_llama2_13b_l1.sh
+
+# Megatron-core version this recipe was authored against. Recorded for
+# reference only; nothing is checked or installed at runtime.
+requires:
+  megatron_core: "0.19.2"
+
+model:
+  base: ./model.yaml
+  # Full 40 layers. Set a reduced depth in a derived config if the target
+  # machine cannot hold it; see Known Limitations in README.md.
+
+runtime:
+  backend: megatron_cli
+
+  training:
+    train_steps: ${TRAIN_STEPS:-100}
+    sequence_length: 4096
+    micro_batch_size: 1
+    global_batch_size: 16
+    learning_rate: 1.0e-4
+    weight_decay: 0.1
+    precision: bf16
+
+  parallel:
+    tensor: 4
+    pipeline: 1
+    context: 1
+
+  distributed:
+    gpus_per_node: 8
+    num_nodes: 1
+    master_addr: ${MASTER_ADDR:-127.0.0.1}
+    master_port: ${MASTER_PORT:-54360}
+
+  data:
+    # Text models use the RedPajama document dataset unless mock data is enabled.
+    dataset: ${DATASET}
+    tokenizer_path: ${TOKENIZER_PATH}
+    tokenizer_type: ${TOKENIZER_TYPE:-HuggingFaceTokenizer}
+    mock_data: ${USE_MOCK_DATA:-false}
+
+  kernel:
+    transformer_impl: transformer_engine
+    flash_attention: true
+    sequence_parallel: true
+
+  backend_options:
+    use_distributed_optimizer: true
+    no_create_attention_mask_in_dataloader: true
+    attention_softmax_in_fp32: true
+    cross_entropy_loss_fusion: true

@@ -1,0 +1,33 @@
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+schema_version: 1
+model_id: qwen25_7b
+family: qwen2
+
+source:
+  hf_model_id: Qwen/Qwen2.5-7B
+
+# Full Qwen2.5-7B shape. A job that needs a smaller recipe overrides the
+# fields it changes inside its own model section.
+num_layers: 28
+hidden_size: 3584
+ffn_hidden_size: 18944
+vocab_size: 152064
+max_position_embeddings: 131072
+
+attention:
+  num_heads: 28
+  num_query_groups: 4
+
+position_embedding_type: rope
+rotary_base: 1000000
+normalization: RMSNorm
+normalization_epsilon: 1.0e-6
+gated_linear_unit: true
+add_bias_linear: false
+untie_embeddings_and_output_weights: true
+make_vocab_size_divisible_by: 64
+
+architecture_options:
+  add_qkv_bias: true
+  rotary_percent: 1.0
