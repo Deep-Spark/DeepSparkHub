@@ -1,22 +1,27 @@
-set -x
+#!/bin/bash
+# Copyright (c) 2026, Shanghai Iluvatar CoreX Semiconductor Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
 
-HOME=$(cd "$(dirname "$0")"; pwd)
-echo "HOME:$HOME"
-PATH_DATASETS=/home/datasets/verl
-PATH_MODEL=/home/model_zoos/verl
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+echo "SCRIPT_DIR:${SCRIPT_DIR}"
+
+DATASET_DIR="${DATASET_DIR:?set DATASET_DIR to the directory containing the gsm8k parquet dataset}"
+MODEL_PATH="${MODEL_PATH:?set MODEL_PATH to the local Qwen3-8B weight directory}"
 
 export VLLM_USE_V1=0
 
 python3 -m verl.trainer.main_ppo \
     algorithm.adv_estimator=grpo \
-    data.train_files=$PATH_DATASETS/gsm8k/train.parquet \
-    data.val_files=$PATH_DATASETS/gsm8k/test.parquet \
+    data.train_files="${DATASET_DIR}/gsm8k/train.parquet" \
+    data.val_files="${DATASET_DIR}/gsm8k/test.parquet" \
     data.train_batch_size=4 \
     data.max_prompt_length=512 \
     data.max_response_length=1024 \
     data.filter_overlong_prompts=True \
     data.truncation='error' \
-    actor_rollout_ref.model.path=$PATH_MODEL/Qwen3-8B \
+    actor_rollout_ref.model.path="${MODEL_PATH}" \
     actor_rollout_ref.actor.optim.lr=1e-6 \
     actor_rollout_ref.model.use_remove_padding=True \
     actor_rollout_ref.actor.ppo_mini_batch_size=4 \
@@ -45,4 +50,4 @@ python3 -m verl.trainer.main_ppo \
     trainer.nnodes=1 \
     trainer.save_freq=-1 \
     trainer.test_freq=10 \
-    trainer.total_epochs=1 $@
+    trainer.total_epochs=1 "$@"

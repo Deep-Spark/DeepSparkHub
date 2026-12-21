@@ -77,6 +77,7 @@
 | [Qwen3-8B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | Qwen3-8B                 | 4.4.0     |
 | [Qwen3-32B Pretrain](models/nlp/llm/qwen3-32b/megatron-lm)     | Megatron-LM        | Qwen3-32B                | dev-only  |
 | [Qwen3.5-35B-A3B Pretrain](models/nlp/llm/qwen3.5-35b-a3b/megatron-lm) | Megatron-LM        | Qwen3.5-35B-A3B          | dev-only  |
+| [Qwen3.5-35B-A3B GRPO (verl)](models/nlp/llm/qwen3.5-35b-a3b/verl) | verl               | Qwen3.5-35B-A3B          | 5.0.0     |
 | [Qwen3-4B Full SFT](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
 | [Qwen3-4B SFT](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
 | [Qwen3-4B DPO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
