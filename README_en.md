@@ -23,7 +23,7 @@
 |----------------------------------------------------------------|--------------------|-----------|
 | [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | 3.4.0     |
 | [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | 3.4.0     |
-| [Bloom-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | 3.4.0     |
+| [BLOOM-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | 3.4.0     |
 | [ChatGLM-6B](models/nlp/llm/chatglm-6b/pytorch)                | DeepSpeed          | 3.1.0     |
 | [ChatGLM2-6B SFT](models/nlp/llm/chatglm2-6b-sft/pytorch)      | DeepSpeed          | 3.4.0     |
 | [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | 4.2.0     |
@@ -104,8 +104,8 @@
 | [AlexNet](models/cv/classification/alexnet/tensorflow)                               | TensorFlow   | ImageNet | 3.1.0     |
 | [BYOL](models/cv/classification/byol/pytorch)                                        | PyTorch      | ImageNet | 3.1.0     |
 | [CBAM](models/cv/classification/cbam/pytorch)                                        | PyTorch      | ImageNet | 3.0.0     |
-| [ConvNext](models/cv/classification/convnext/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
-| [CspDarknet53](models/cv/classification/cspdarknet53/pytorch)                        | PyTorch      | ImageNet | 3.0.0     |
+| [ConvNeXt](models/cv/classification/convnext/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
+| [CSPDarknet53](models/cv/classification/cspdarknet53/pytorch)                        | PyTorch      | ImageNet | 3.0.0     |
 | [DenseNet](models/cv/classification/densenet/paddlepaddle)                           | PaddlePaddle | ImageNet | 3.1.0     |
 | [DenseNet](models/cv/classification/densenet/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
 | [DPN92](models/cv/classification/dpn92/pytorch)                                      | PyTorch      | ImageNet | 2.2.0     |
@@ -217,7 +217,7 @@
 | [CenterNet](models/cv/detection/centernet/paddlepaddle)              | PaddlePaddle          | COCO    | 3.0.0     |
 | [Co-DETR](models/cv/detection/co-detr/pytorch)                       | PyTorch               | COCO    | 3.1.0     |
 | [CornerNet](models/cv/detection/cornernet_mmdet/pytorch)             | PyTorch (MMDetection) | COCO    | 3.0.0     |
-| [DCNV2](models/cv/detection/dcnv2_mmdet/pytorch)                     | PyTorch (MMDetection) | COCO    | 3.0.0     |
+| [DCNv2](models/cv/detection/dcnv2_mmdet/pytorch)                     | PyTorch (MMDetection) | COCO    | 3.0.0     |
 | [DETR](models/cv/detection/detr/paddlepaddle)                        | PaddlePaddle          | COCO    | 3.0.0     |
 | [Faster R-CNN](models/cv/detection/fasterrcnn/pytorch)               | PyTorch               | COCO    | 2.2.0     |
 | [FCOS](models/cv/detection/fcos/paddlepaddle)                        | PaddlePaddle          | COCO    | 3.0.0     |
@@ -327,15 +327,15 @@
 |-----------------------------------------------------------------------------|--------------|----------------|-----------|
 | [3D-UNet](models/cv/semantic_segmentation/unet3d/pytorch)                   | PyTorch      | kits19         | 2.2.0     |
 | [APCNet](models/cv/semantic_segmentation/apcnet/pytorch)                    | PyTorch      | Cityscapes     | 2.2.0     |
-| [Attention U-net](models/cv/semantic_segmentation/att_unet/pytorch)         | PyTorch      | Cityscapes     | 3.0.0     |
+| [Attention U-Net](models/cv/semantic_segmentation/att_unet/pytorch)         | PyTorch      | Cityscapes     | 3.0.0     |
 | [BiSeNet](models/cv/semantic_segmentation/bisenet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [BiSeNetV2](models/cv/semantic_segmentation/bisenetv2/paddlepaddle)         | PaddlePaddle | Cityscapes     | 3.0.0     |
 | [BiSeNetV2](models/cv/semantic_segmentation/bisenetv2/pytorch)              | PyTorch      | Cityscapes     | 3.1.1     |
 | [CGNet](models/cv/semantic_segmentation/cgnet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
 | [ContextNet](models/cv/semantic_segmentation/contextnet/pytorch)            | PyTorch      | COCO           | 2.2.0     |
-| [DabNet](models/cv/semantic_segmentation/dabnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
+| [DABNet](models/cv/semantic_segmentation/dabnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [DANet](models/cv/semantic_segmentation/danet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
-| [DDRnet](models/cv/semantic_segmentation/ddrnet/pytorch)                    | PyTorch      | Cityscapes     | 3.0.0     |
+| [DDRNet](models/cv/semantic_segmentation/ddrnet/pytorch)                    | PyTorch      | Cityscapes     | 3.0.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/pytorch)              | PyTorch      | COCO           | 2.2.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/paddlepaddle)         | PaddlePaddle | Cityscapes     | 2.3.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/mindspore)            | MindSpore    | VOC            | 3.0.0     |
@@ -354,9 +354,9 @@
 | [FCN](models/cv/semantic_segmentation/fcn/pytorch)                          | PyTorch      | COCO           | 2.2.0     |
 | [FPENet](models/cv/semantic_segmentation/fpenet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [GCNet](models/cv/semantic_segmentation/gcnet/pytorch)                      | PyTorch      | Cityscapes     | 2.2.0     |
-| [HardNet](models/cv/semantic_segmentation/hardnet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
+| [HarDNet](models/cv/semantic_segmentation/hardnet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [ICNet](models/cv/semantic_segmentation/icnet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
-| [LedNet](models/cv/semantic_segmentation/lednet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
+| [LEDNet](models/cv/semantic_segmentation/lednet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [LinkNet](models/cv/semantic_segmentation/linknet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [Mask2Former](models/cv/semantic_segmentation/mask2former/pytorch)          | PyTorch      | Cityscapes     | 3.1.0     |
 | [MobileSeg](models/cv/semantic_segmentation/mobileseg/paddlepaddle)         | PaddlePaddle | Cityscapes     | 3.1.0     |
@@ -381,8 +381,8 @@
 
 | Model                                                            | Framework | Dataset | SDK |
 |------------------------------------------------------------------|-----------|---------|-----------|
-| [basicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
-| [basicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
+| [BasicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
+| [BasicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
 | [ESRGAN](models/cv/super_resolution/esrgan/pytorch)              | PyTorch   | DIV2K   | 2.2.0     |
 | [LIIF](models/cv/super_resolution/liif/pytorch)                  | PyTorch   | DIV2K   | 2.2.0     |
 | [RealBasicVSR](models/cv/super_resolution/real_basicvsr/pytorch) | PyTorch   | REDS    | 2.2.0     |

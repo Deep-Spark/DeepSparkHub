@@ -1,4 +1,4 @@
-# Bloom-7B1 (Firefly)
+# BLOOM-7B1 (Firefly)
 
 ## Model Description
 
@@ -50,8 +50,8 @@ bash train.sh 16 configs/bloom-sft-full.json full
 
 | Model     | GPU     | peft     | num_gpus | train_samples_per_second | train_steps_per_second |
 |-----------|---------|----------|----------|--------------------------|------------------------|
-| Bloom-7B1 | BI-V150 | QLoRA    | 1        | 2.041                    | 0.128                  |
-| Bloom-7B1 | BI-V150 | Full sft | 16       | 4.587                    | 0.072                  |
+| BLOOM-7B1 | BI-V150 | QLoRA    | 1        | 2.041                    | 0.128                  |
+| BLOOM-7B1 | BI-V150 | Full sft | 16       | 4.587                    | 0.072                  |
 
 ## References
 

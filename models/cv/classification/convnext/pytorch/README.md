@@ -1,10 +1,10 @@
-# ConvNext
+# ConvNeXt
 
 ## Model Description
 
-ConvNext is a modern convolutional neural network architecture that bridges the gap between traditional ConvNets and
+ConvNeXt is a modern convolutional neural network architecture that bridges the gap between traditional ConvNets and
 Vision Transformers. Inspired by Transformer designs, it incorporates techniques like large kernel sizes, layer
-normalization, and inverted bottlenecks to achieve state-of-the-art performance. ConvNext demonstrates that properly
+normalization, and inverted bottlenecks to achieve state-of-the-art performance. ConvNeXt demonstrates that properly
 modernized ConvNets can match or exceed Transformer-based models in accuracy and efficiency across various vision tasks.
 Its simplicity and strong performance make it a compelling choice for image classification and other computer vision
 applications.

@@ -1,4 +1,4 @@
-# HardNet
+# HarDNet
 
 ## Model Description
 

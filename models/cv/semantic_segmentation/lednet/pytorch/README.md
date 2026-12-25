@@ -1,4 +1,4 @@
-# LedNet
+# LEDNet
 
 ## Model Description
 

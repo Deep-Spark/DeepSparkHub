@@ -1,11 +1,11 @@
-# CspDarknet53
+# CSPDarknet53
 
 ## Model Description
 
-CspDarknet53 is an efficient backbone network for object detection, combining Cross Stage Partial (CSP) connections with
+CSPDarknet53 is an efficient backbone network for object detection, combining Cross Stage Partial (CSP) connections with
 the Darknet architecture. It reduces computational complexity while maintaining feature richness by splitting feature
 maps across stages. The model achieves better gradient flow and reduces memory usage compared to traditional Darknet
-architectures. CspDarknet53 is particularly effective in real-time detection tasks, offering a good balance between
+architectures. CSPDarknet53 is particularly effective in real-time detection tasks, offering a good balance between
 accuracy and speed, making it popular in modern object detection frameworks like YOLOv4.
 
 ## Supported Environments
@@ -60,8 +60,8 @@ python3 -m torch.distributed.launch --nproc_per_node=8 --use_env train.py --batc
 
 | Model        | GPU        | FP32                      |
 |--------------|------------|---------------------------|
-| CspDarknet53 | BI-V100 x8 | Acc@1 76.644     fps 1049 |
-| CspDarknet53 | BI-V100 x1 | fps 148                   |
+| CSPDarknet53 | BI-V100 x8 | Acc@1 76.644     fps 1049 |
+| CSPDarknet53 | BI-V100 x1 | fps 148                   |
 
 ## References
 
