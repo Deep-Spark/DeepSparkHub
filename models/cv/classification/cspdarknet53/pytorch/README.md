@@ -1,16 +1,16 @@
-# CspDarknet53
+# CSPDarknet53
 
 ## Model Description
 
-CspDarknet53 is an efficient backbone network for object detection, combining Cross Stage Partial (CSP) connections with
+CSPDarknet53 is an efficient backbone network for object detection, combining Cross Stage Partial (CSP) connections with
 the Darknet architecture. It reduces computational complexity while maintaining feature richness by splitting feature
 maps across stages. The model achieves better gradient flow and reduces memory usage compared to traditional Darknet
-architectures. CspDarknet53 is particularly effective in real-time detection tasks, offering a good balance between
+architectures. CSPDarknet53 is particularly effective in real-time detection tasks, offering a good balance between
 accuracy and speed, making it popular in modern object detection frameworks like YOLOv4.
 
 ## Supported Environments
 
-| GPU    | [IXUCA SDK](https://gitee.com/deep-spark/deepspark#%E5%A4%A9%E6%95%B0%E6%99%BA%E7%AE%97%E8%BD%AF%E4%BB%B6%E6%A0%88-ixuca) | Release |
+| GPU    | [SDK](https://developer.iluvatar.com/downloads) | Release |
 | :----: | :----: | :----: |
 | BI-V150 | 4.2.0     |  25.03  |
 | BI-V100 | 3.0.0     |  23.06  |
@@ -60,8 +60,8 @@ python3 -m torch.distributed.launch --nproc_per_node=8 --use_env train.py --batc
 
 | Model        | GPU        | FP32                      |
 |--------------|------------|---------------------------|
-| CspDarknet53 | BI-V100 x8 | Acc@1 76.644     fps 1049 |
-| CspDarknet53 | BI-V100 x1 | fps 148                   |
+| CSPDarknet53 | BI-V100 x8 | Acc@1 76.644     fps 1049 |
+| CSPDarknet53 | BI-V100 x1 | fps 148                   |
 
 ## References
 

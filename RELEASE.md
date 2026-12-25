@@ -10,7 +10,7 @@
 | Release Date | Release Version | IXUCA SDK |
 |--------------|-----------------|-----------|
 | Dec 2026     | 26.12           | v5.0.0    |
-| Jun 2026     | 26.09           | v5.0.0    |
+| Sep 2026     | 26.09           | v5.0.0    |
 | Jun 2026     | 26.06           | v4.4.0    |
 | Mar 2026     | 26.03           | v4.4.0    |
 | Dec 2025     | 25.12           | v4.3.0    |
@@ -33,10 +33,10 @@
 
 #### 模型与算法
 
-* 新增了 16 个大模型训练微调示例，使用了 [Megatron-LM](https://github.com/NVIDIA/Megatron-LM)、[Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge)、[LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) 和 [verl](https://github.com/volcengine/verl) 工具箱
+* 新增了 16 个大模型预训练、微调及强化学习示例，基于 [Megatron-LM](https://github.com/NVIDIA/Megatron-LM)、[Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge)、[LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) 和 [verl](https://github.com/volcengine/verl) 框架
 
 <table>
-    <tr align="left"><th colspan=5>LLM</th></tr>
+    <tr align="left"><th colspan="3">LLM / Multimodal</th></tr>
     <tr>
         <td>Llama2-13B Pretrain (Megatron-LM)</td>
         <td>Qwen2.5-7B Pretrain (Megatron-LM)</td>
@@ -71,9 +71,9 @@
 
 #### 修复更新
 
-* 更新了 Qwen3 系列模型的支持环境信息至 IXUCA SDK 5.0.0 / Release 26.12
-* 修复了 huggingface_hub 无 cached_download 接口时 diffusers 导入失败的问题
-* 修复了 CI 初始化脚本安装 numactl 前未刷新 apt 列表的问题
+* 更新了 Qwen3 系列模型的支持环境信息至 SDK 5.0.0 / Release 26.12
+* 修复了 `huggingface_hub` 缺失 `cached_download` 接口时 `diffusers` 导入失败的问题
+* 修复了 CI 初始化脚本安装 `numactl` 前未更新 `apt` 软件包列表的问题
 
 #### 版本关联
 

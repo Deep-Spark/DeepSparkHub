@@ -1,4 +1,4 @@
-# Bloom-7B1 (Firefly)
+# BLOOM-7B1 (Firefly)
 
 ## Model Description
 
@@ -9,7 +9,7 @@ perform text tasks it hasn't been explicitly trained for, by casting them as tex
 
 ## Supported Environments
 
-| GPU    | [IXUCA SDK](https://gitee.com/deep-spark/deepspark#%E5%A4%A9%E6%95%B0%E6%99%BA%E7%AE%97%E8%BD%AF%E4%BB%B6%E6%A0%88-ixuca) | Release |
+| GPU    | [SDK](https://developer.iluvatar.com/downloads) | Release |
 | :----: | :----: | :----: |
 | BI-V150 | 4.2.0     |  25.03  |
 | BI-V150 | 3.4.0     |  24.06  |
@@ -50,8 +50,8 @@ bash train.sh 16 configs/bloom-sft-full.json full
 
 | Model     | GPU     | peft     | num_gpus | train_samples_per_second | train_steps_per_second |
 |-----------|---------|----------|----------|--------------------------|------------------------|
-| Bloom-7B1 | BI-V150 | QLoRA    | 1        | 2.041                    | 0.128                  |
-| Bloom-7B1 | BI-V150 | Full sft | 16       | 4.587                    | 0.072                  |
+| BLOOM-7B1 | BI-V150 | QLoRA    | 1        | 2.041                    | 0.128                  |
+| BLOOM-7B1 | BI-V150 | Full sft | 16       | 4.587                    | 0.072                  |
 
 ## References
 

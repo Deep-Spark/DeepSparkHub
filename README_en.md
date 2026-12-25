@@ -13,92 +13,90 @@
 </div>
 <br>
 
-DeepSparkHub selects more than 300 application algorithms and models, covering various fields of AI and general
-computing. It supports mainstream intelligent computing scenarios in the market, including smart cities, digital
-individuals, healthcare, education, communication, energy, and more.
+`DeepSparkHub` is an open-source ModelZoo from Iluvatar CoreX for small model training as well as large model pretraining, fine-tuning, and reinforcement learning, featuring hundreds of mainstream algorithms and models covering large language models (LLM), computer vision (CV), multimodal, natural language processing (NLP), speech, reinforcement learning, recommendation systems, and more. It is compatible with mainstream training and fine-tuning frameworks such as `PyTorch`, `TensorFlow`, `PaddlePaddle`, `Megatron-LM`, `DeepSpeed`, `LLaMA-Factory`, and `verl`, providing ready-to-use training practices and tool support.
 
 ## ModelZoo
 
 ### LLM (Large Language Model)
 
-| Model                                                          | Framework          | Dataset/Weight           | IXUCA SDK |
-|----------------------------------------------------------------|--------------------|--------------------------|-----------|
-| [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | baichuan2-7b-base        | 3.4.0     |
-| [Bloom-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | school_math_0.25M        | 3.4.0     |
-| [ChatGLM-6B](models/nlp/llm/chatglm-6b/pytorch)                | DeepSpeed          | ADGEN & chatglm-6b       | 3.1.0     |
-| [ChatGLM2-6B SFT](models/nlp/llm/chatglm2-6b-sft/pytorch)      | DeepSpeed          | ADGEN & chatglm2-6b      | 3.4.0     |
-| [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | ADGEN & chatglm3-6b      | 4.2.0     |
-| [DeepSeekMoE](models/nlp/llm/deepseek-moe/pytorch)             | ColossalAI         | deepseek-moe-16b-base    | 4.2.0     |
-| [DeepSeek-LLM-7B](models/nlp/llm/deepseek-llm-7b/verl)         | verl               | deepseek-llm-7b-chat     | 4.3.0     |
-| [DeepSeek-V3 Pretrain](models/nlp/llm/deepseek-v3/megatron-lm)       | Megatron-LM        | DeepSeek-V3              | 5.0.0     |
-| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/megatron-bridge) | Megatron-Bridge    | DeepSeek-V4-Flash        | 5.0.0     |
-| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/llamafactory) | LLaMA-Factory      | DeepSeek-V4-Flash        | 5.0.0     |
-| [GLM-4](models/nlp/llm/glm-4/pytorch)                          | Torchrun           | glm-4-9b-chat            | 4.2.0     |
-| [GLM-4.7 SFT](models/nlp/llm/glm-4.7/llamafactory)               | LLaMA-Factory      | GLM-4.7-Flash            | 5.0.0     |
-| [Gemma-2-2B-IT](models/nlp/llm/gemma-2-2b-it/verl)             | verl               | gemma-2-2b-it            | 4.3.0     |
-| [Llama-7B](models/nlp/llm/llama-7b/pytorch)                    | ColossalAI         | llama-7b-hf              | 3.1.0     |
-| [Llama2-7B](models/nlp/llm/llama2-7b/pytorch)                  | Megatron-DeepSpeed | Bookcorpus               | 3.1.0     |
-| [Llama2-7B RMF](models/nlp/llm/llama2-7b_reward_sft/pytorch)   | DeepSpeed          | Dahoas/rm-static         | 3.1.1     |
-| [Llama2-7B RLHF](models/nlp/llm/llama2-7b_rlhf/pytorch)        | Megatron-DeepSpeed | llama2-7b&tiny-llama     | 3.4.0     |
-| [Llama2-7B SFT](models/nlp/llm/llama2-7b_sft/pytorch)          | Megatron-DeepSpeed | GPT Small-117M           | 3.1.1     |
-| [Llama2-13B](models/nlp/llm/llama2-13b/pytorch)                | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Llama2-34B](models/nlp/llm/llama2-34b/pytorch)                | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Llama3-8B](models/nlp/llm/llama3_8b/pytorch)                  | Megatron-DeepSpeed | Bookcorpus               | 4.2.0     |
-| [Llama3-8B](models/nlp/llm/llama3_8b/megatron-lm)              | Megatron-LM        | GPT Small-117M           | 4.3.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b_sft/pytorch)          | ColossalAI         | school_math_0.25M        | 4.2.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Meta-Llama-3-8B          | 4.3.0     |
-| [Llama3-8B PPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B DPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B KTO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B DPO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Full SFT](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B KTO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Pretrain](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Reward](models/nlp/llm/llama3_8b/llamafactory)      | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Mamba-2](models/nlp/llm/mamba-2/pytorch)                      | Megatron-LM        | GPT Small-117M           | 4.1.1     |
-| [MiniCPM](models/nlp/llm/minicpm/pytorch)                      | DeepSpeed          | MiniCPM-2B-sft-bf16      | 4.2.0     |
-| [Mixtral 8x7B](models/nlp/llm/mixtral/pytorch)                 | Megatron-LM        | GPT Small-117M           | 4.2.0     |
-| [Mixtral 8x7B](models/nlp/llm/mixtral/openrlhf)                | OpenRLHF           | Mixtral-8x7B-v0.1        | 4.3.0     |
-| [Phi-3](models/nlp/llm/phi-3/pytorch)                          | Torchrun           | Phi-3-mini-4k-instruct   | 4.2.0     |
-| [QWen-7B](models/nlp/llm/qwen-7b/pytorch)                      | Firefly            | qwen-7b                  | 3.4.0     |
-| [QWen1.5-7B](models/nlp/llm/qwen1.5-7b/pytorch)                | Firefly            | school_math              | 4.2.0     |
-| [QWen1.5-14B](models/nlp/llm/qwen1.5-14b/pytorch)              | Firefly            | school_math              | 4.2.0     |
-| [Qwen2-7B](models/nlp/llm/qwen2-7b/verl)                       | verl               | qwen2-7b                 | 4.3.0     |
-| [Qwen2.5-7B SFT](models/nlp/llm/qwen2.5-7b/pytorch)            | LLaMA-Factory      | qwen2.5-7b               | 4.2.0     |
-| [Qwen2.5-7B SWIFT](models/nlp/llm/qwen2.5-7b/ms-swift)         | SWIFT              | qwen2.5-7b               | 5.0.0     |
-| [Qwen2.5-1.5B verl](models/nlp/llm/qwen2.5-1.5b/verl)          | verl               | qwen2.5-1.5b             | 4.2.0     |
-| [Qwen2.5-7B verl](models/nlp/llm/qwen2.5-7b/verl)              | verl               | qwen2.5-7b               | 4.2.0     |
-| [Qwen2.5-3B](models/nlp/llm/qwen2.5-3b/pytorch)                | ColossalAI         | qwen2.5-3b               | 4.3.0     |
-| [Qwen3-0.6B SFT](models/nlp/llm/qwen3/loongforge)              | LoongForge         | Qwen3-0.6B               | 4.4.0     |
-| [Qwen3-0.6B Pretrain](models/nlp/llm/qwen3/loongforge)         | LoongForge         | Qwen3-0.6B               | 4.4.0     |
-| [Qwen3-4B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | Qwen3-4B                 | 4.4.0     |
-| [Qwen3-4B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | Qwen3-4B                 | 4.4.0     |
-| [Qwen3-8B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | Qwen3-8B                 | 4.4.0     |
-| [Qwen3-8B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | Qwen3-8B                 | 4.4.0     |
-| [Qwen3-32B Pretrain](models/nlp/llm/qwen3-32b/megatron-lm)     | Megatron-LM        | Qwen3-32B                | dev-only  |
-| [Qwen3.5-35B-A3B Pretrain](models/nlp/llm/qwen3.5-35b-a3b/megatron-lm) | Megatron-LM        | Qwen3.5-35B-A3B          | dev-only  |
-| [Qwen3.5-35B-A3B GRPO (verl)](models/nlp/llm/qwen3.5-35b-a3b/verl) | verl               | Qwen3.5-35B-A3B          | 5.0.0     |
-| [Qwen3-4B Full SFT](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B SFT](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B DPO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B KTO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B Pretrain](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B Reward](models/nlp/llm/qwen3-4b/llamafactory)        | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B SWIFT](models/nlp/llm/qwen3-4b/ms-swift)             | SWIFT              | Qwen3-4B-Base            | 5.0.0     |
-| [Qwen3-8B](models/nlp/llm/qwen3-8b/verl)                       | verl               | qwen3-8b                 | 4.3.0     |
-| [Qwen3-8B Full SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
-| [Qwen3-8B LoRA SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
-| [Yi-6B](models/nlp/llm/yi-6b/pytorch)                          | DeepSpeed          | Yi-6B                    | 4.2.0     |
-| [Yi-1.5-6B](models/nlp/llm/yi-1.5-6b/pytorch)                  | DeepSpeed          | Yi-1.5-6B                | 4.2.0     |
-| [Yi-VL-6B](models/nlp/llm/yi-vl-6b/pytorch)                    | LLaMA-Factory      | Yi-VL-6B-hf              | 4.2.0     |
+| Model                                                          | Framework          | SDK |
+|----------------------------------------------------------------|--------------------|-----------|
+| [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | 3.4.0     |
+| [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | 3.4.0     |
+| [BLOOM-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | 3.4.0     |
+| [ChatGLM-6B](models/nlp/llm/chatglm-6b/pytorch)                | DeepSpeed          | 3.1.0     |
+| [ChatGLM2-6B SFT](models/nlp/llm/chatglm2-6b-sft/pytorch)      | DeepSpeed          | 3.4.0     |
+| [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | 4.2.0     |
+| [DeepSeekMoE](models/nlp/llm/deepseek-moe/pytorch)             | ColossalAI         | 4.2.0     |
+| [DeepSeek-LLM-7B](models/nlp/llm/deepseek-llm-7b/verl)         | verl               | 4.3.0     |
+| [DeepSeek-V3 Pretrain](models/nlp/llm/deepseek-v3/megatron-lm)       | Megatron-LM        | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/megatron-bridge) | Megatron-Bridge    | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/llamafactory) | LLaMA-Factory      | 5.0.0     |
+| [GLM-4](models/nlp/llm/glm-4/pytorch)                          | Torchrun           | 4.2.0     |
+| [GLM-4.7 SFT](models/nlp/llm/glm-4.7/llamafactory)               | LLaMA-Factory      | 5.0.0     |
+| [Gemma-2-2B-IT](models/nlp/llm/gemma-2-2b-it/verl)             | verl               | 4.3.0     |
+| [Llama-7B](models/nlp/llm/llama-7b/pytorch)                    | ColossalAI         | 3.1.0     |
+| [Llama2-7B](models/nlp/llm/llama2-7b/pytorch)                  | Megatron-DeepSpeed | 3.1.0     |
+| [Llama2-7B RMF](models/nlp/llm/llama2-7b_reward_sft/pytorch)   | DeepSpeed          | 3.1.1     |
+| [Llama2-7B RLHF](models/nlp/llm/llama2-7b_rlhf/pytorch)        | Megatron-DeepSpeed | 3.4.0     |
+| [Llama2-7B SFT](models/nlp/llm/llama2-7b_sft/pytorch)          | Megatron-DeepSpeed | 3.1.1     |
+| [Llama2-13B](models/nlp/llm/llama2-13b/pytorch)                | Megatron-DeepSpeed | 3.4.0     |
+| [Llama2-34B](models/nlp/llm/llama2-34b/pytorch)                | Megatron-DeepSpeed | 3.4.0     |
+| [Llama3-8B](models/nlp/llm/llama3_8b/pytorch)                  | Megatron-DeepSpeed | 4.2.0     |
+| [Llama3-8B](models/nlp/llm/llama3_8b/megatron-lm)              | Megatron-LM        | 4.3.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b_sft/pytorch)          | ColossalAI         | 4.2.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.3.0     |
+| [Llama3-8B PPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B DPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B KTO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B DPO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Full SFT](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B KTO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Pretrain](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Reward](models/nlp/llm/llama3_8b/llamafactory)      | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Mamba-2](models/nlp/llm/mamba-2/pytorch)                      | Megatron-LM        | 4.1.1     |
+| [MiniCPM](models/nlp/llm/minicpm/pytorch)                      | DeepSpeed          | 4.2.0     |
+| [Mixtral 8x7B](models/nlp/llm/mixtral/pytorch)                 | Megatron-LM        | 4.2.0     |
+| [Mixtral 8x7B](models/nlp/llm/mixtral/openrlhf)                | OpenRLHF           | 4.3.0     |
+| [Phi-3](models/nlp/llm/phi-3/pytorch)                          | Torchrun           | 4.2.0     |
+| [Qwen-7B](models/nlp/llm/qwen-7b/pytorch)                      | Firefly            | 3.4.0     |
+| [Qwen1.5-7B](models/nlp/llm/qwen1.5-7b/pytorch)                | Firefly            | 4.2.0     |
+| [Qwen1.5-14B](models/nlp/llm/qwen1.5-14b/pytorch)              | Firefly            | 4.2.0     |
+| [Qwen2-7B](models/nlp/llm/qwen2-7b/verl)                       | verl               | 4.3.0     |
+| [Qwen2.5-7B SFT](models/nlp/llm/qwen2.5-7b/pytorch)            | LLaMA-Factory      | 4.2.0     |
+| [Qwen2.5-7B SWIFT](models/nlp/llm/qwen2.5-7b/ms-swift)         | SWIFT              | 5.0.0     |
+| [Qwen2.5-1.5B verl](models/nlp/llm/qwen2.5-1.5b/verl)          | verl               | 4.2.0     |
+| [Qwen2.5-7B verl](models/nlp/llm/qwen2.5-7b/verl)              | verl               | 4.2.0     |
+| [Qwen2.5-3B](models/nlp/llm/qwen2.5-3b/pytorch)                | ColossalAI         | 4.3.0     |
+| [Qwen3-0.6B SFT](models/nlp/llm/qwen3/loongforge)              | LoongForge         | 4.4.0     |
+| [Qwen3-0.6B Pretrain](models/nlp/llm/qwen3/loongforge)         | LoongForge         | 4.4.0     |
+| [Qwen3-4B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | 4.4.0     |
+| [Qwen3-4B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | 4.4.0     |
+| [Qwen3-8B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | 4.4.0     |
+| [Qwen3-8B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | 4.4.0     |
+| [Qwen3-32B Pretrain](models/nlp/llm/qwen3-32b/megatron-lm)     | Megatron-LM        | dev-only  |
+| [Qwen3.5-35B-A3B Pretrain](models/nlp/llm/qwen3.5-35b-a3b/megatron-lm) | Megatron-LM        | dev-only  |
+| [Qwen3.5-35B-A3B GRPO (verl)](models/nlp/llm/qwen3.5-35b-a3b/verl) | verl               | 5.0.0     |
+| [Qwen3-4B Full SFT](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B SFT](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B DPO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B KTO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B Pretrain](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B Reward](models/nlp/llm/qwen3-4b/llamafactory)        | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B SWIFT](models/nlp/llm/qwen3-4b/ms-swift)             | SWIFT              | 5.0.0     |
+| [Qwen3-8B](models/nlp/llm/qwen3-8b/verl)                       | verl               | 4.3.0     |
+| [Qwen3-8B Full SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | dev-only  |
+| [Qwen3-8B LoRA SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | dev-only  |
+| [Yi-6B](models/nlp/llm/yi-6b/pytorch)                          | DeepSpeed          | 4.2.0     |
+| [Yi-1.5-6B](models/nlp/llm/yi-1.5-6b/pytorch)                  | DeepSpeed          | 4.2.0     |
+| [Yi-VL-6B](models/nlp/llm/yi-vl-6b/pytorch)                    | LLaMA-Factory      | 4.2.0     |
 
 ### Computer Vision
 
 #### Classification
 
-| Model                                                                                | Framework    | Dataset  | IXUCA SDK |
+| Model                                                                                | Framework    | Dataset  | SDK |
 |--------------------------------------------------------------------------------------|--------------|----------|-----------|
 | [ACmix](models/cv/classification/acmix/pytorch)                                      | PyTorch      | ImageNet | 2.2.0     |
 | [ACNet](models/cv/classification/acnet/pytorch)                                      | PyTorch      | ImageNet | 3.1.0     |
@@ -106,8 +104,8 @@ individuals, healthcare, education, communication, energy, and more.
 | [AlexNet](models/cv/classification/alexnet/tensorflow)                               | TensorFlow   | ImageNet | 3.1.0     |
 | [BYOL](models/cv/classification/byol/pytorch)                                        | PyTorch      | ImageNet | 3.1.0     |
 | [CBAM](models/cv/classification/cbam/pytorch)                                        | PyTorch      | ImageNet | 3.0.0     |
-| [ConvNext](models/cv/classification/convnext/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
-| [CspDarknet53](models/cv/classification/cspdarknet53/pytorch)                        | PyTorch      | ImageNet | 3.0.0     |
+| [ConvNeXt](models/cv/classification/convnext/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
+| [CSPDarknet53](models/cv/classification/cspdarknet53/pytorch)                        | PyTorch      | ImageNet | 3.0.0     |
 | [DenseNet](models/cv/classification/densenet/paddlepaddle)                           | PaddlePaddle | ImageNet | 3.1.0     |
 | [DenseNet](models/cv/classification/densenet/pytorch)                                | PyTorch      | ImageNet | 2.2.0     |
 | [DPN92](models/cv/classification/dpn92/pytorch)                                      | PyTorch      | ImageNet | 2.2.0     |
@@ -169,13 +167,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Face Detection
 
-| Model                                                     | Framework | Dataset    | IXUCA SDK |
+| Model                                                     | Framework | Dataset    | SDK |
 |-----------------------------------------------------------|-----------|------------|-----------|
 | [RetinaFace](models/cv/face_detection/retinaface/pytorch) | PyTorch   | WIDER FACE | 3.0.0     |
 
 #### Face Recognition
 
-| Model                                                          | Framework    | Dataset            | IXUCA SDK |
+| Model                                                          | Framework    | Dataset            | SDK |
 |----------------------------------------------------------------|--------------|--------------------|-----------|
 | [ArcFace](models/cv/face_recognition/arcface/pytorch)          | PyTorch      | CASIA-WebFaces&LFW | 3.0.0     |
 | [BlazeFace](models/cv/face_recognition/blazeface/paddlepaddle) | PaddlePaddle | WIDER FACE         | 3.1.0     |
@@ -185,7 +183,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Instance Segmentation
 
-| Model                                                      | Framework    | Dataset | IXUCA SDK |
+| Model                                                      | Framework    | Dataset | SDK |
 |------------------------------------------------------------|--------------|---------|-----------|
 | [SOLO](models/cv/instance_segmentation/solo/pytorch)       | PyTorch      | COCO    | 3.0.0     |
 | [SOLOv2](models/cv/detection/solov2/paddlepaddle)          | PaddlePaddle | COCO    | 3.0.0     |
@@ -194,14 +192,14 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Image Generation
 
-| Model                                                      | Framework    | Dataset  | IXUCA SDK |
+| Model                                                      | Framework    | Dataset  | SDK |
 |------------------------------------------------------------|--------------|----------|-----------|
 | [DCGAN](models/cv/image_generation/dcgan/mindspore)        | MindSpore    | ImageNet | 3.0.0     |
 | [Pix2Pix](models/cv/image_generation/pix2pix/paddlepaddle) | PaddlePaddle | facades  | 3.1.0     |
 
 #### Knowledge Distillation
 
-| Model                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                    | Framework | Dataset      | SDK |
 |------------------------------------------|-----------|--------------|-----------|
 | [CWD](models/cv/distiller/cwd/pytorch)   | PyTorch   | Cityscapes   | 3.0.0     |
 | [RKD](models/cv/distiller/rkd/pytorch)   | PyTorch   | CUB-200-2011 | 3.0.0     |
@@ -209,7 +207,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Object Detection
 
-| Model                                                                | Framework             | Dataset | IXUCA SDK |
+| Model                                                                | Framework             | Dataset | SDK |
 |----------------------------------------------------------------------|-----------------------|---------|-----------|
 | [ATSS](models/cv/detection/atss_mmdet/pytorch)                       | PyTorch (MMDetection) | COCO    | 3.0.0     |
 | [AutoAssign](models/cv/detection/autoassign/pytorch)                 | PyTorch               | COCO    | 2.2.0     |
@@ -219,7 +217,7 @@ individuals, healthcare, education, communication, energy, and more.
 | [CenterNet](models/cv/detection/centernet/paddlepaddle)              | PaddlePaddle          | COCO    | 3.0.0     |
 | [Co-DETR](models/cv/detection/co-detr/pytorch)                       | PyTorch               | COCO    | 3.1.0     |
 | [CornerNet](models/cv/detection/cornernet_mmdet/pytorch)             | PyTorch (MMDetection) | COCO    | 3.0.0     |
-| [DCNV2](models/cv/detection/dcnv2_mmdet/pytorch)                     | PyTorch (MMDetection) | COCO    | 3.0.0     |
+| [DCNv2](models/cv/detection/dcnv2_mmdet/pytorch)                     | PyTorch (MMDetection) | COCO    | 3.0.0     |
 | [DETR](models/cv/detection/detr/paddlepaddle)                        | PaddlePaddle          | COCO    | 3.0.0     |
 | [Faster R-CNN](models/cv/detection/fasterrcnn/pytorch)               | PyTorch               | COCO    | 2.2.0     |
 | [FCOS](models/cv/detection/fcos/paddlepaddle)                        | PaddlePaddle          | COCO    | 3.0.0     |
@@ -257,7 +255,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### 3D Object Detection
 
-| Model                                                           | Framework | Dataset          | IXUCA SDK |
+| Model                                                           | Framework | Dataset          | SDK |
 |-----------------------------------------------------------------|-----------|------------------|-----------|
 | [BEVFormer](models/cv/3d_detection/bevformer/pytorch)           | PyTorch   | nuScenes&CAN bus | 3.0.0     |
 | [CenterPoint](models/cv/3d_detection/centerpoint/pytorch)       | PyTorch   | nuScenes         | 3.1.1     |
@@ -273,13 +271,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### 3D Reconstruction
 
-| Model                                                    | Framework | Dataset | IXUCA SDK |
+| Model                                                    | Framework | Dataset | SDK |
 |----------------------------------------------------------|-----------|---------|-----------|
 | [HashNeRF](models/cv/3d-reconstruction/hashnerf/pytorch) | PyTorch   | fox     | 2.2.0     |
 
 #### GNN (Graph Neural Network)
 
-| Model                                             | Framework    | Dataset                  | IXUCA SDK |
+| Model                                             | Framework    | Dataset                  | SDK |
 |---------------------------------------------------|--------------|--------------------------|-----------|
 | [GAT](models/cv/gnn/gat/paddlepaddle)             | PaddlePaddle | CORA                     | 3.1.0     |
 | [GCN](models/cv/gnn/GCN/mindspore)                | MindSpore    | CORA & Citeseer          | 3.0.0     |
@@ -288,7 +286,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### OCR
 
-| Model                                                 | Framework    | Dataset   | IXUCA SDK |
+| Model                                                 | Framework    | Dataset   | SDK |
 |-------------------------------------------------------|--------------|-----------|-----------|
 | [CRNN](models/cv/ocr/crnn/mindspore)                  | MindSpore    | OCR_Recog | 3.1.0     |
 | [CRNN](models/cv/ocr/crnn/paddlepaddle)               | PaddlePaddle | LMDB      | 2.3.0     |
@@ -304,13 +302,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Point Cloud
 
-| Model                                                  | Framework | Dataset                         | IXUCA SDK |
+| Model                                                  | Framework | Dataset                         | SDK |
 |--------------------------------------------------------|-----------|---------------------------------|-----------|
 | [Point-BERT](models/cv/point_cloud/point-bert/pytorch) | PyTorch   | ShapeNet55 & processed ModelNet | 2.2.0     |
 
 #### Pose Estimation
 
-| Model                                          | Framework    | Dataset | IXUCA SDK |
+| Model                                          | Framework    | Dataset | SDK |
 |------------------------------------------------|--------------|---------|-----------|
 | [AlphaPose](models/cv/pose/alphapose/pytorch)  | PyTorch      | COCO    | 3.0.0     |
 | [HRNet](models/cv/pose/hrnet/pytorch)          | PyTorch      | COCO    | 2.2.0     |
@@ -319,25 +317,25 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Self-Supervised Learning
 
-| Model                                                 | Framework | Dataset  | IXUCA SDK |
+| Model                                                 | Framework | Dataset  | SDK |
 |-------------------------------------------------------|-----------|----------|-----------|
 | [MAE](models/cv/self_supervised_learning/mae/pytorch) | PyTorch   | ImageNet | 3.0.0     |
 
 #### Semantic Segmentation
 
-| Model                                                                       | Framework    | Dataset        | IXUCA SDK |
+| Model                                                                       | Framework    | Dataset        | SDK |
 |-----------------------------------------------------------------------------|--------------|----------------|-----------|
 | [3D-UNet](models/cv/semantic_segmentation/unet3d/pytorch)                   | PyTorch      | kits19         | 2.2.0     |
 | [APCNet](models/cv/semantic_segmentation/apcnet/pytorch)                    | PyTorch      | Cityscapes     | 2.2.0     |
-| [Attention U-net](models/cv/semantic_segmentation/att_unet/pytorch)         | PyTorch      | Cityscapes     | 3.0.0     |
+| [Attention U-Net](models/cv/semantic_segmentation/att_unet/pytorch)         | PyTorch      | Cityscapes     | 3.0.0     |
 | [BiSeNet](models/cv/semantic_segmentation/bisenet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [BiSeNetV2](models/cv/semantic_segmentation/bisenetv2/paddlepaddle)         | PaddlePaddle | Cityscapes     | 3.0.0     |
 | [BiSeNetV2](models/cv/semantic_segmentation/bisenetv2/pytorch)              | PyTorch      | Cityscapes     | 3.1.1     |
 | [CGNet](models/cv/semantic_segmentation/cgnet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
 | [ContextNet](models/cv/semantic_segmentation/contextnet/pytorch)            | PyTorch      | COCO           | 2.2.0     |
-| [DabNet](models/cv/semantic_segmentation/dabnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
+| [DABNet](models/cv/semantic_segmentation/dabnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [DANet](models/cv/semantic_segmentation/danet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
-| [DDRnet](models/cv/semantic_segmentation/ddrnet/pytorch)                    | PyTorch      | Cityscapes     | 3.0.0     |
+| [DDRNet](models/cv/semantic_segmentation/ddrnet/pytorch)                    | PyTorch      | Cityscapes     | 3.0.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/pytorch)              | PyTorch      | COCO           | 2.2.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/paddlepaddle)         | PaddlePaddle | Cityscapes     | 2.3.0     |
 | [DeepLabV3](models/cv/semantic_segmentation/deeplabv3/mindspore)            | MindSpore    | VOC            | 3.0.0     |
@@ -351,14 +349,14 @@ individuals, healthcare, education, communication, energy, and more.
 | [ENet](models/cv/semantic_segmentation/enet/pytorch)                        | PyTorch      | COCO           | 2.2.0     |
 | [ERFNet](models/cv/semantic_segmentation/erfnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [ESPNet](models/cv/semantic_segmentation/espnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
-| [FastFCN](models/cv/semantic_segmentation/fastfcn/paddlepaddle)             | PyTorch      | ADE20K         | 3.1.0     |
+| [FastFCN](models/cv/semantic_segmentation/fastfcn/paddlepaddle)             | PaddlePaddle | ADE20K         | 3.1.0     |
 | [FastSCNN](models/cv/semantic_segmentation/fastscnn/pytorch)                | PyTorch      | COCO           | 2.2.0     |
 | [FCN](models/cv/semantic_segmentation/fcn/pytorch)                          | PyTorch      | COCO           | 2.2.0     |
 | [FPENet](models/cv/semantic_segmentation/fpenet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [GCNet](models/cv/semantic_segmentation/gcnet/pytorch)                      | PyTorch      | Cityscapes     | 2.2.0     |
-| [HardNet](models/cv/semantic_segmentation/hardnet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
+| [HarDNet](models/cv/semantic_segmentation/hardnet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [ICNet](models/cv/semantic_segmentation/icnet/pytorch)                      | PyTorch      | COCO           | 2.2.0     |
-| [LedNet](models/cv/semantic_segmentation/lednet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
+| [LEDNet](models/cv/semantic_segmentation/lednet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [LinkNet](models/cv/semantic_segmentation/linknet/pytorch)                  | PyTorch      | COCO           | 2.2.0     |
 | [Mask2Former](models/cv/semantic_segmentation/mask2former/pytorch)          | PyTorch      | Cityscapes     | 3.1.0     |
 | [MobileSeg](models/cv/semantic_segmentation/mobileseg/paddlepaddle)         | PaddlePaddle | Cityscapes     | 3.1.0     |
@@ -381,10 +379,10 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Super Resolution
 
-| Model                                                            | Framework | Dataset | IXUCA SDK |
+| Model                                                            | Framework | Dataset | SDK |
 |------------------------------------------------------------------|-----------|---------|-----------|
-| [basicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
-| [basicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
+| [BasicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
+| [BasicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
 | [ESRGAN](models/cv/super_resolution/esrgan/pytorch)              | PyTorch   | DIV2K   | 2.2.0     |
 | [LIIF](models/cv/super_resolution/liif/pytorch)                  | PyTorch   | DIV2K   | 2.2.0     |
 | [RealBasicVSR](models/cv/super_resolution/real_basicvsr/pytorch) | PyTorch   | REDS    | 2.2.0     |
@@ -393,7 +391,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Multi-Object Tracking
 
-| Model                                                               | Framework    | Dataset     | IXUCA SDK |
+| Model                                                               | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------|--------------|-------------|-----------|
 | [ByteTrack](models/cv/multi_object_tracking/bytetrack/paddlepaddle) | PaddlePaddle | MOT17       | 3.1.0     |
 | [DeepSORT](models/cv/multi_object_tracking/deep_sort/pytorch)       | PyTorch      | Market-1501 | 3.0.0     |
@@ -401,7 +399,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 ### Multimodal
 
-| Model                                                                                              | Framework | Dataset        | IXUCA SDK |
+| Model                                                                                              | Framework | Dataset        | SDK |
 |----------------------------------------------------------------------------------------------------|-----------|----------------|-----------|
 | [BLIP](models/multimodal/vision-language_model/blip/pytorch)                                       | PyTorch   | COCO           | 3.1.1     |
 | [CLIP](models/multimodal/contrastive_learning/clip/pytorch)                                        | PyTorch   | CIFAR100       | 2.2.0     |
@@ -430,19 +428,19 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Cloze Test
 
-| Model                                    | Framework | Dataset               | IXUCA SDK |
+| Model                                    | Framework | Dataset               | SDK |
 |------------------------------------------|-----------|-----------------------|-----------|
 | [GLM](models/nlp/cloze_test/glm/pytorch) | PyTorch   | GLMForMultiTokenCloze | 2.2.0     |
 
 #### Dialogue Generation
 
-| Model                                             | Framework | Dataset | IXUCA SDK |
+| Model                                             | Framework | Dataset | SDK |
 |---------------------------------------------------|-----------|---------|-----------|
 | [CPM](models/nlp/dialogue_generation/cpm/pytorch) | PyTorch   | STC     | 2.2.0     |
 
 #### Language Modeling
 
-| Model                                                                   | Framework         | Dataset            | IXUCA SDK |
+| Model                                                                   | Framework         | Dataset            | SDK |
 |-------------------------------------------------------------------------|-------------------|--------------------|-----------|
 | [BART](models/nlp/language_model/bart_fairseq/pytorch)                  | PyTorch (Fairseq) | RTE                | 3.0.0     |
 | [BERT NER](models/nlp/ner/bert/pytorch)                                 | PyTorch           | CoNLL-2003         | 3.0.0     |
@@ -452,7 +450,7 @@ individuals, healthcare, education, communication, energy, and more.
 | [BERT Pretraining](models/nlp/language_model/bert/tensorflow)           | TensorFlow        | MNLI               | 3.0.0     |
 | [BERT Pretraining](models/nlp/language_model/bert/mindspore)            | MindSpore         | SQuAD              | 3.0.0     |
 | [BERT Text Classification](models/nlp/text_classification/bert/pytorch) | PyTorch           | GLUE               | 3.0.0     |
-| [BERT Text Summerization](models/nlp/text_summarisation/bert/pytorch)   | PyTorch           | cnn_dailymail      | 3.0.0     |
+| [BERT Text Summarization](models/nlp/text_summarisation/bert/pytorch)   | PyTorch           | cnn_dailymail      | 3.0.0     |
 | [BERT Question Answering](models/nlp/question_answering/bert/pytorch)   | PyTorch           | SQuAD              | 3.0.0     |
 | [GPT2-Medium-EN](models/nlp/llm/gpt2-medium-en/paddlepaddle)            | PaddlePaddle      | SST-2              | 3.1.0     |
 | [RoBERTa](models/nlp/language_model/roberta_fairseq/pytorch)            | PyTorch (Fairseq) | RTE                | 3.0.0     |
@@ -460,13 +458,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Text Correction
 
-| Model                                                  | Framework    | Dataset | IXUCA SDK |
+| Model                                                  | Framework    | Dataset | SDK |
 |--------------------------------------------------------|--------------|---------|-----------|
 | [ERNIE](models/nlp/text_correction/ernie/paddlepaddle) | PaddlePaddle | corpus  | 2.3.0     |
 
 #### Translation
 
-| Model                                                                 | Framework         | Dataset | IXUCA SDK |
+| Model                                                                 | Framework         | Dataset | SDK |
 |-----------------------------------------------------------------------|-------------------|---------|-----------|
 | [Convolutional](models/nlp/translation/convolutional_fairseq/pytorch) | PyTorch (Fairseq) | WMT14   | 3.0.0     |
 | [T5](models/nlp/translation/t5/pytorch)                               | PyTorch           | WMT14   | 2.2.0     |
@@ -475,7 +473,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 ### Reinforcement Learning
 
-| Model                                                                     | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                     | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------------|--------------|-------------|-----------|
 | [DQN](models/reinforcement_learning/q-learning-networks/dqn/paddlepaddle) | PaddlePaddle | CartPole-v0 | 3.1.0     |
 
@@ -483,7 +481,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Speech Recognition
 
-| Model                                                                                          | Framework       | Dataset     | IXUCA SDK |
+| Model                                                                                          | Framework       | Dataset     | SDK |
 |------------------------------------------------------------------------------------------------|-----------------|-------------|-----------|
 | [Conformer](models/audio/speech_recognition/conformer_wenet/pytorch)                           | PyTorch (WeNet) | AISHELL     | 2.2.0     |
 | [Conformer](models/audio/speech_recognition/conformer/pytorch)                                 | PyTorch         | LibriSpeech | 4.3.0     |
@@ -496,9 +494,9 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Speech Synthesis
 
-| Model                                                                        | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                        | Framework    | Dataset     | SDK |
 |------------------------------------------------------------------------------|--------------|-------------|-----------|
-| [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/pytorch)           | DeepSpeed    | openslr     | 4.3.0     |
+| [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/deepspeed)         | DeepSpeed    | openslr     | 4.3.0     |
 | [PP-TTS-FastSpeech2](models/audio/speech_synthesis/fastspeech2/paddlepaddle) | PaddlePaddle | CSMSC       | 3.1.0     |
 | [PP-TTS-HiFiGAN](models/audio/speech_synthesis/hifigan/paddlepaddle)         | PaddlePaddle | CSMSC       | 3.1.0     |
 | [Tacotron2](models/audio/speech_synthesis/tacotron2/pytorch)                 | PyTorch      | LJSpeech    | 2.2.0     |
@@ -509,25 +507,25 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Graph Machine Learning
 
-| Model                                                                       | Framework | Dataset            | IXUCA SDK |
+| Model                                                                       | Framework | Dataset            | SDK |
 |-----------------------------------------------------------------------------|-----------|--------------------|-----------|
 | [Graph WaveNet](models/others/graph_machine_learning/graph_wavenet/pytorch) | PyTorch   | METR-LA & PEMS-BAY | 2.2.0     |
 
 #### Kolmogorov-Arnold Networks
 
-| Model                                                       | Framework | Dataset | IXUCA SDK |
+| Model                                                       | Framework | Dataset | SDK |
 |-------------------------------------------------------------|-----------|---------|-----------|
 | [KAN](models/others/kolmogorov_arnold_networks/kan/pytorch) | PyTorch   | -       | 4.1.1     |
 
 #### Model Pruning
 
-| Model                                                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                                                    | Framework | Dataset      | SDK |
 |--------------------------------------------------------------------------|-----------|--------------|-----------|
 | [Network Slimming](models/others/model_pruning/network-slimming/pytorch) | PyTorch   | CIFAR-10/100 | 3.0.0     |
 
 #### Recommendation Systems
 
-| Model                                                                    | Framework    | Dataset         | IXUCA SDK |
+| Model                                                                    | Framework    | Dataset         | SDK |
 |--------------------------------------------------------------------------|--------------|-----------------|-----------|
 | [DeepFM](models/others/recommendation_systems/deepfm/paddlepaddle)       | PaddlePaddle | Criteo_Terabyte | 2.3.0     |
 | [DLRM](models/others/recommendation_systems/dlrm/pytorch)                | PyTorch      | Criteo_Terabyte | 2.2.0     |
