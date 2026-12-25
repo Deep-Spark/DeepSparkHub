@@ -13,15 +13,13 @@
 </div>
 <br>
 
-DeepSparkHub selects more than 300 application algorithms and models, covering various fields of AI and general
-computing. It supports mainstream intelligent computing scenarios in the market, including smart cities, digital
-individuals, healthcare, education, communication, energy, and more.
+`DeepSparkHub` is an open-source Modelzoo of training and fine-tuning model examples from Iluvatar CoreX, featuring hundreds of mainstream algorithms and models covering large language models (LLM), computer vision (CV), multimodal, natural language processing (NLP), speech, reinforcement learning, recommendation systems, and more. It is compatible with mainstream training and fine-tuning frameworks such as `PyTorch`, `TensorFlow`, `PaddlePaddle`, `Megatron-LM`, `DeepSpeed`, `LLaMA-Factory`, and `verl`, providing ready-to-use training practices and tool support.
 
 ## ModelZoo
 
 ### LLM (Large Language Model)
 
-| Model                                                          | Framework          | Dataset/Weight           | IXUCA SDK |
+| Model                                                          | Framework          | Dataset/Weight           | SDK |
 |----------------------------------------------------------------|--------------------|--------------------------|-----------|
 | [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
 | [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | baichuan2-7b-base        | 3.4.0     |
@@ -98,7 +96,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Classification
 
-| Model                                                                                | Framework    | Dataset  | IXUCA SDK |
+| Model                                                                                | Framework    | Dataset  | SDK |
 |--------------------------------------------------------------------------------------|--------------|----------|-----------|
 | [ACmix](models/cv/classification/acmix/pytorch)                                      | PyTorch      | ImageNet | 2.2.0     |
 | [ACNet](models/cv/classification/acnet/pytorch)                                      | PyTorch      | ImageNet | 3.1.0     |
@@ -169,13 +167,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Face Detection
 
-| Model                                                     | Framework | Dataset    | IXUCA SDK |
+| Model                                                     | Framework | Dataset    | SDK |
 |-----------------------------------------------------------|-----------|------------|-----------|
 | [RetinaFace](models/cv/face_detection/retinaface/pytorch) | PyTorch   | WIDER FACE | 3.0.0     |
 
 #### Face Recognition
 
-| Model                                                          | Framework    | Dataset            | IXUCA SDK |
+| Model                                                          | Framework    | Dataset            | SDK |
 |----------------------------------------------------------------|--------------|--------------------|-----------|
 | [ArcFace](models/cv/face_recognition/arcface/pytorch)          | PyTorch      | CASIA-WebFaces&LFW | 3.0.0     |
 | [BlazeFace](models/cv/face_recognition/blazeface/paddlepaddle) | PaddlePaddle | WIDER FACE         | 3.1.0     |
@@ -185,7 +183,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Instance Segmentation
 
-| Model                                                      | Framework    | Dataset | IXUCA SDK |
+| Model                                                      | Framework    | Dataset | SDK |
 |------------------------------------------------------------|--------------|---------|-----------|
 | [SOLO](models/cv/instance_segmentation/solo/pytorch)       | PyTorch      | COCO    | 3.0.0     |
 | [SOLOv2](models/cv/detection/solov2/paddlepaddle)          | PaddlePaddle | COCO    | 3.0.0     |
@@ -194,14 +192,14 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Image Generation
 
-| Model                                                      | Framework    | Dataset  | IXUCA SDK |
+| Model                                                      | Framework    | Dataset  | SDK |
 |------------------------------------------------------------|--------------|----------|-----------|
 | [DCGAN](models/cv/image_generation/dcgan/mindspore)        | MindSpore    | ImageNet | 3.0.0     |
 | [Pix2Pix](models/cv/image_generation/pix2pix/paddlepaddle) | PaddlePaddle | facades  | 3.1.0     |
 
 #### Knowledge Distillation
 
-| Model                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                    | Framework | Dataset      | SDK |
 |------------------------------------------|-----------|--------------|-----------|
 | [CWD](models/cv/distiller/cwd/pytorch)   | PyTorch   | Cityscapes   | 3.0.0     |
 | [RKD](models/cv/distiller/rkd/pytorch)   | PyTorch   | CUB-200-2011 | 3.0.0     |
@@ -209,7 +207,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Object Detection
 
-| Model                                                                | Framework             | Dataset | IXUCA SDK |
+| Model                                                                | Framework             | Dataset | SDK |
 |----------------------------------------------------------------------|-----------------------|---------|-----------|
 | [ATSS](models/cv/detection/atss_mmdet/pytorch)                       | PyTorch (MMDetection) | COCO    | 3.0.0     |
 | [AutoAssign](models/cv/detection/autoassign/pytorch)                 | PyTorch               | COCO    | 2.2.0     |
@@ -257,7 +255,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### 3D Object Detection
 
-| Model                                                           | Framework | Dataset          | IXUCA SDK |
+| Model                                                           | Framework | Dataset          | SDK |
 |-----------------------------------------------------------------|-----------|------------------|-----------|
 | [BEVFormer](models/cv/3d_detection/bevformer/pytorch)           | PyTorch   | nuScenes&CAN bus | 3.0.0     |
 | [CenterPoint](models/cv/3d_detection/centerpoint/pytorch)       | PyTorch   | nuScenes         | 3.1.1     |
@@ -273,13 +271,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### 3D Reconstruction
 
-| Model                                                    | Framework | Dataset | IXUCA SDK |
+| Model                                                    | Framework | Dataset | SDK |
 |----------------------------------------------------------|-----------|---------|-----------|
 | [HashNeRF](models/cv/3d-reconstruction/hashnerf/pytorch) | PyTorch   | fox     | 2.2.0     |
 
 #### GNN (Graph Neural Network)
 
-| Model                                             | Framework    | Dataset                  | IXUCA SDK |
+| Model                                             | Framework    | Dataset                  | SDK |
 |---------------------------------------------------|--------------|--------------------------|-----------|
 | [GAT](models/cv/gnn/gat/paddlepaddle)             | PaddlePaddle | CORA                     | 3.1.0     |
 | [GCN](models/cv/gnn/GCN/mindspore)                | MindSpore    | CORA & Citeseer          | 3.0.0     |
@@ -288,7 +286,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### OCR
 
-| Model                                                 | Framework    | Dataset   | IXUCA SDK |
+| Model                                                 | Framework    | Dataset   | SDK |
 |-------------------------------------------------------|--------------|-----------|-----------|
 | [CRNN](models/cv/ocr/crnn/mindspore)                  | MindSpore    | OCR_Recog | 3.1.0     |
 | [CRNN](models/cv/ocr/crnn/paddlepaddle)               | PaddlePaddle | LMDB      | 2.3.0     |
@@ -304,13 +302,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Point Cloud
 
-| Model                                                  | Framework | Dataset                         | IXUCA SDK |
+| Model                                                  | Framework | Dataset                         | SDK |
 |--------------------------------------------------------|-----------|---------------------------------|-----------|
 | [Point-BERT](models/cv/point_cloud/point-bert/pytorch) | PyTorch   | ShapeNet55 & processed ModelNet | 2.2.0     |
 
 #### Pose Estimation
 
-| Model                                          | Framework    | Dataset | IXUCA SDK |
+| Model                                          | Framework    | Dataset | SDK |
 |------------------------------------------------|--------------|---------|-----------|
 | [AlphaPose](models/cv/pose/alphapose/pytorch)  | PyTorch      | COCO    | 3.0.0     |
 | [HRNet](models/cv/pose/hrnet/pytorch)          | PyTorch      | COCO    | 2.2.0     |
@@ -319,13 +317,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Self-Supervised Learning
 
-| Model                                                 | Framework | Dataset  | IXUCA SDK |
+| Model                                                 | Framework | Dataset  | SDK |
 |-------------------------------------------------------|-----------|----------|-----------|
 | [MAE](models/cv/self_supervised_learning/mae/pytorch) | PyTorch   | ImageNet | 3.0.0     |
 
 #### Semantic Segmentation
 
-| Model                                                                       | Framework    | Dataset        | IXUCA SDK |
+| Model                                                                       | Framework    | Dataset        | SDK |
 |-----------------------------------------------------------------------------|--------------|----------------|-----------|
 | [3D-UNet](models/cv/semantic_segmentation/unet3d/pytorch)                   | PyTorch      | kits19         | 2.2.0     |
 | [APCNet](models/cv/semantic_segmentation/apcnet/pytorch)                    | PyTorch      | Cityscapes     | 2.2.0     |
@@ -381,7 +379,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Super Resolution
 
-| Model                                                            | Framework | Dataset | IXUCA SDK |
+| Model                                                            | Framework | Dataset | SDK |
 |------------------------------------------------------------------|-----------|---------|-----------|
 | [basicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
 | [basicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
@@ -393,7 +391,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Multi-Object Tracking
 
-| Model                                                               | Framework    | Dataset     | IXUCA SDK |
+| Model                                                               | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------|--------------|-------------|-----------|
 | [ByteTrack](models/cv/multi_object_tracking/bytetrack/paddlepaddle) | PaddlePaddle | MOT17       | 3.1.0     |
 | [DeepSORT](models/cv/multi_object_tracking/deep_sort/pytorch)       | PyTorch      | Market-1501 | 3.0.0     |
@@ -401,7 +399,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 ### Multimodal
 
-| Model                                                                                              | Framework | Dataset        | IXUCA SDK |
+| Model                                                                                              | Framework | Dataset        | SDK |
 |----------------------------------------------------------------------------------------------------|-----------|----------------|-----------|
 | [BLIP](models/multimodal/vision-language_model/blip/pytorch)                                       | PyTorch   | COCO           | 3.1.1     |
 | [CLIP](models/multimodal/contrastive_learning/clip/pytorch)                                        | PyTorch   | CIFAR100       | 2.2.0     |
@@ -430,19 +428,19 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Cloze Test
 
-| Model                                    | Framework | Dataset               | IXUCA SDK |
+| Model                                    | Framework | Dataset               | SDK |
 |------------------------------------------|-----------|-----------------------|-----------|
 | [GLM](models/nlp/cloze_test/glm/pytorch) | PyTorch   | GLMForMultiTokenCloze | 2.2.0     |
 
 #### Dialogue Generation
 
-| Model                                             | Framework | Dataset | IXUCA SDK |
+| Model                                             | Framework | Dataset | SDK |
 |---------------------------------------------------|-----------|---------|-----------|
 | [CPM](models/nlp/dialogue_generation/cpm/pytorch) | PyTorch   | STC     | 2.2.0     |
 
 #### Language Modeling
 
-| Model                                                                   | Framework         | Dataset            | IXUCA SDK |
+| Model                                                                   | Framework         | Dataset            | SDK |
 |-------------------------------------------------------------------------|-------------------|--------------------|-----------|
 | [BART](models/nlp/language_model/bart_fairseq/pytorch)                  | PyTorch (Fairseq) | RTE                | 3.0.0     |
 | [BERT NER](models/nlp/ner/bert/pytorch)                                 | PyTorch           | CoNLL-2003         | 3.0.0     |
@@ -460,13 +458,13 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Text Correction
 
-| Model                                                  | Framework    | Dataset | IXUCA SDK |
+| Model                                                  | Framework    | Dataset | SDK |
 |--------------------------------------------------------|--------------|---------|-----------|
 | [ERNIE](models/nlp/text_correction/ernie/paddlepaddle) | PaddlePaddle | corpus  | 2.3.0     |
 
 #### Translation
 
-| Model                                                                 | Framework         | Dataset | IXUCA SDK |
+| Model                                                                 | Framework         | Dataset | SDK |
 |-----------------------------------------------------------------------|-------------------|---------|-----------|
 | [Convolutional](models/nlp/translation/convolutional_fairseq/pytorch) | PyTorch (Fairseq) | WMT14   | 3.0.0     |
 | [T5](models/nlp/translation/t5/pytorch)                               | PyTorch           | WMT14   | 2.2.0     |
@@ -475,7 +473,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 ### Reinforcement Learning
 
-| Model                                                                     | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                     | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------------|--------------|-------------|-----------|
 | [DQN](models/reinforcement_learning/q-learning-networks/dqn/paddlepaddle) | PaddlePaddle | CartPole-v0 | 3.1.0     |
 
@@ -483,7 +481,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Speech Recognition
 
-| Model                                                                                          | Framework       | Dataset     | IXUCA SDK |
+| Model                                                                                          | Framework       | Dataset     | SDK |
 |------------------------------------------------------------------------------------------------|-----------------|-------------|-----------|
 | [Conformer](models/audio/speech_recognition/conformer_wenet/pytorch)                           | PyTorch (WeNet) | AISHELL     | 2.2.0     |
 | [Conformer](models/audio/speech_recognition/conformer/pytorch)                                 | PyTorch         | LibriSpeech | 4.3.0     |
@@ -496,7 +494,7 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Speech Synthesis
 
-| Model                                                                        | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                        | Framework    | Dataset     | SDK |
 |------------------------------------------------------------------------------|--------------|-------------|-----------|
 | [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/pytorch)           | DeepSpeed    | openslr     | 4.3.0     |
 | [PP-TTS-FastSpeech2](models/audio/speech_synthesis/fastspeech2/paddlepaddle) | PaddlePaddle | CSMSC       | 3.1.0     |
@@ -509,25 +507,25 @@ individuals, healthcare, education, communication, energy, and more.
 
 #### Graph Machine Learning
 
-| Model                                                                       | Framework | Dataset            | IXUCA SDK |
+| Model                                                                       | Framework | Dataset            | SDK |
 |-----------------------------------------------------------------------------|-----------|--------------------|-----------|
 | [Graph WaveNet](models/others/graph_machine_learning/graph_wavenet/pytorch) | PyTorch   | METR-LA & PEMS-BAY | 2.2.0     |
 
 #### Kolmogorov-Arnold Networks
 
-| Model                                                       | Framework | Dataset | IXUCA SDK |
+| Model                                                       | Framework | Dataset | SDK |
 |-------------------------------------------------------------|-----------|---------|-----------|
 | [KAN](models/others/kolmogorov_arnold_networks/kan/pytorch) | PyTorch   | -       | 4.1.1     |
 
 #### Model Pruning
 
-| Model                                                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                                                    | Framework | Dataset      | SDK |
 |--------------------------------------------------------------------------|-----------|--------------|-----------|
 | [Network Slimming](models/others/model_pruning/network-slimming/pytorch) | PyTorch   | CIFAR-10/100 | 3.0.0     |
 
 #### Recommendation Systems
 
-| Model                                                                    | Framework    | Dataset         | IXUCA SDK |
+| Model                                                                    | Framework    | Dataset         | SDK |
 |--------------------------------------------------------------------------|--------------|-----------------|-----------|
 | [DeepFM](models/others/recommendation_systems/deepfm/paddlepaddle)       | PaddlePaddle | Criteo_Terabyte | 2.3.0     |
 | [DLRM](models/others/recommendation_systems/dlrm/pytorch)                | PyTorch      | Criteo_Terabyte | 2.2.0     |

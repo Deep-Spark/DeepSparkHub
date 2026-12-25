@@ -6,7 +6,7 @@ Qwen2 is the new series of Qwen large language models. For Qwen2, we release a n
 
 ## Supported Environments
 
-| GPU    | [IXUCA SDK](https://gitee.com/deep-spark/deepspark#%E5%A4%A9%E6%95%B0%E6%99%BA%E7%AE%97%E8%BD%AF%E4%BB%B6%E6%A0%88-ixuca) | Release |
+| GPU    | [SDK](https://developer.iluvatar.com/downloads) | Release |
 | :----: | :----: | :----: |
 | BI-V150 | dev-only  |  25.09  |
 

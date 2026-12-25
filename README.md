@@ -13,13 +13,13 @@
 </div>
 <br>
 
-`DeepSparkHub`甄选上百个应用算法和模型，覆盖 AI 和通用计算各领域，支持主流市场智能计算场景，包括智慧城市、数字个人、医疗、教育、通信、能源等多个领域。
+`DeepSparkHub` 天数智芯开源的训练、微调模型示例库，精选数百个主流算法与模型，覆盖大语言模型（LLM）、计算机视觉（CV）、多模态、自然语言处理（NLP）、语音、强化学习及推荐系统等领域，兼容 `PyTorch`、`TensorFlow`、`PaddlePaddle` 及 `Megatron-LM`、`DeepSpeed`、`LLaMA-Factory`、`verl` 等主流训练与微调框架，提供开箱即用的训练实践与工具支持。
 
 ## 模型库
 
 ### 大语言模型（LLM）
 
-| Model                                                          | Framework          | Dataset/Weight           | IXUCA SDK |
+| Model                                                          | Framework          | Dataset/Weight           | SDK |
 |----------------------------------------------------------------|--------------------|--------------------------|-----------|
 | [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
 | [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | baichuan2-7b-base        | 3.4.0     |
@@ -96,7 +96,7 @@
 
 #### 视觉分类
 
-| Model                                                                                | Framework    | Dataset  | IXUCA SDK |
+| Model                                                                                | Framework    | Dataset  | SDK |
 |--------------------------------------------------------------------------------------|--------------|----------|-----------|
 | [ACmix](models/cv/classification/acmix/pytorch)                                      | PyTorch      | ImageNet | 2.2.0     |
 | [ACNet](models/cv/classification/acnet/pytorch)                                      | PyTorch      | ImageNet | 3.1.0     |
@@ -167,13 +167,13 @@
 
 #### 人脸检测
 
-| Model                                                     | Framework | Dataset    | IXUCA SDK |
+| Model                                                     | Framework | Dataset    | SDK |
 |-----------------------------------------------------------|-----------|------------|-----------|
 | [RetinaFace](models/cv/face_detection/retinaface/pytorch) | PyTorch   | WIDER FACE | 3.0.0     |
 
 #### 人脸识别
 
-| Model                                                          | Framework    | Dataset            | IXUCA SDK |
+| Model                                                          | Framework    | Dataset            | SDK |
 |----------------------------------------------------------------|--------------|--------------------|-----------|
 | [ArcFace](models/cv/face_recognition/arcface/pytorch)          | PyTorch      | CASIA-WebFaces&LFW | 3.0.0     |
 | [BlazeFace](models/cv/face_recognition/blazeface/paddlepaddle) | PaddlePaddle | WIDER FACE         | 3.1.0     |
@@ -183,7 +183,7 @@
 
 #### 实例分割
 
-| Model                                                      | Framework    | Dataset | IXUCA SDK |
+| Model                                                      | Framework    | Dataset | SDK |
 |------------------------------------------------------------|--------------|---------|-----------|
 | [SOLO](models/cv/instance_segmentation/solo/pytorch)       | PyTorch      | COCO    | 3.0.0     |
 | [SOLOv2](models/cv/detection/solov2/paddlepaddle)          | PaddlePaddle | COCO    | 3.0.0     |
@@ -192,14 +192,14 @@
 
 #### 图像生成
 
-| Model                                                      | Framework    | Dataset  | IXUCA SDK |
+| Model                                                      | Framework    | Dataset  | SDK |
 |------------------------------------------------------------|--------------|----------|-----------|
 | [DCGAN](models/cv/image_generation/dcgan/mindspore)        | MindSpore    | ImageNet | 3.0.0     |
 | [Pix2Pix](models/cv/image_generation/pix2pix/paddlepaddle) | PaddlePaddle | facades  | 3.1.0     |
 
 #### 知识蒸馏
 
-| Model                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                    | Framework | Dataset      | SDK |
 |------------------------------------------|-----------|--------------|-----------|
 | [CWD](models/cv/distiller/cwd/pytorch)   | PyTorch   | Cityscapes   | 3.0.0     |
 | [RKD](models/cv/distiller/rkd/pytorch)   | PyTorch   | CUB-200-2011 | 3.0.0     |
@@ -207,7 +207,7 @@
 
 #### 目标检测
 
-| Model                                                                | Framework             | Dataset | IXUCA SDK |
+| Model                                                                | Framework             | Dataset | SDK |
 |----------------------------------------------------------------------|-----------------------|---------|-----------|
 | [ATSS](models/cv/detection/atss_mmdet/pytorch)                       | PyTorch (MMDetection) | COCO    | 3.0.0     |
 | [AutoAssign](models/cv/detection/autoassign/pytorch)                 | PyTorch               | COCO    | 2.2.0     |
@@ -255,7 +255,7 @@
 
 #### 三维目标检测
 
-| Model                                                           | Framework | Dataset          | IXUCA SDK |
+| Model                                                           | Framework | Dataset          | SDK |
 |-----------------------------------------------------------------|-----------|------------------|-----------|
 | [BEVFormer](models/cv/3d_detection/bevformer/pytorch)           | PyTorch   | nuScenes&CAN bus | 3.0.0     |
 | [CenterPoint](models/cv/3d_detection/centerpoint/pytorch)       | PyTorch   | nuScenes         | 3.1.1     |
@@ -271,13 +271,13 @@
 
 #### 三维重建
 
-| Model                                                    | Framework | Dataset | IXUCA SDK |
+| Model                                                    | Framework | Dataset | SDK |
 |----------------------------------------------------------|-----------|---------|-----------|
 | [HashNeRF](models/cv/3d-reconstruction/hashnerf/pytorch) | PyTorch   | fox     | 2.2.0     |
 
 #### 图神经网络（GNN）
 
-| Model                                             | Framework    | Dataset                  | IXUCA SDK |
+| Model                                             | Framework    | Dataset                  | SDK |
 |---------------------------------------------------|--------------|--------------------------|-----------|
 | [GAT](models/cv/gnn/gat/paddlepaddle)             | PaddlePaddle | CORA                     | 3.1.0     |
 | [GCN](models/cv/gnn/GCN/mindspore)                | MindSpore    | CORA & Citeseer          | 3.0.0     |
@@ -286,7 +286,7 @@
 
 #### 光学字符识别（OCR）
 
-| Model                                                 | Framework    | Dataset   | IXUCA SDK |
+| Model                                                 | Framework    | Dataset   | SDK |
 |-------------------------------------------------------|--------------|-----------|-----------|
 | [CRNN](models/cv/ocr/crnn/mindspore)                  | MindSpore    | OCR_Recog | 3.1.0     |
 | [CRNN](models/cv/ocr/crnn/paddlepaddle)               | PaddlePaddle | LMDB      | 2.3.0     |
@@ -302,13 +302,13 @@
 
 #### 点云
 
-| Model                                                  | Framework | Dataset                         | IXUCA SDK |
+| Model                                                  | Framework | Dataset                         | SDK |
 |--------------------------------------------------------|-----------|---------------------------------|-----------|
 | [Point-BERT](models/cv/point_cloud/point-bert/pytorch) | PyTorch   | ShapeNet55 & processed ModelNet | 2.2.0     |
 
 #### 姿态估计
 
-| Model                                          | Framework    | Dataset | IXUCA SDK |
+| Model                                          | Framework    | Dataset | SDK |
 |------------------------------------------------|--------------|---------|-----------|
 | [AlphaPose](models/cv/pose/alphapose/pytorch)  | PyTorch      | COCO    | 3.0.0     |
 | [HRNet](models/cv/pose/hrnet/pytorch)          | PyTorch      | COCO    | 2.2.0     |
@@ -317,13 +317,13 @@
 
 #### 自监督学习
 
-| Model                                                 | Framework | Dataset  | IXUCA SDK |
+| Model                                                 | Framework | Dataset  | SDK |
 |-------------------------------------------------------|-----------|----------|-----------|
 | [MAE](models/cv/self_supervised_learning/mae/pytorch) | PyTorch   | ImageNet | 3.0.0     |
 
 #### 语义分割
 
-| Model                                                                       | Framework    | Dataset        | IXUCA SDK |
+| Model                                                                       | Framework    | Dataset        | SDK |
 |-----------------------------------------------------------------------------|--------------|----------------|-----------|
 | [3D-UNet](models/cv/semantic_segmentation/unet3d/pytorch)                   | PyTorch      | kits19         | 2.2.0     |
 | [APCNet](models/cv/semantic_segmentation/apcnet/pytorch)                    | PyTorch      | Cityscapes     | 2.2.0     |
@@ -379,7 +379,7 @@
 
 #### 超分辨率
 
-| Model                                                            | Framework | Dataset | IXUCA SDK |
+| Model                                                            | Framework | Dataset | SDK |
 |------------------------------------------------------------------|-----------|---------|-----------|
 | [basicVSR++](models/cv/super_resolution/basicvsr++/pytorch)      | PyTorch   | REDS    | 2.2.0     |
 | [basicVSR](models/cv/super_resolution/basicvsr/pytorch)          | PyTorch   | REDS    | 2.2.0     |
@@ -391,7 +391,7 @@
 
 #### 多目标跟踪
 
-| Model                                                               | Framework    | Dataset     | IXUCA SDK |
+| Model                                                               | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------|--------------|-------------|-----------|
 | [ByteTrack](models/cv/multi_object_tracking/bytetrack/paddlepaddle) | PaddlePaddle | MOT17       | 3.1.0     |
 | [DeepSORT](models/cv/multi_object_tracking/deep_sort/pytorch)       | PyTorch      | Market-1501 | 3.0.0     |
@@ -399,7 +399,7 @@
 
 ### 多模态
 
-| Model                                                                                              | Framework | Dataset        | IXUCA SDK |
+| Model                                                                                              | Framework | Dataset        | SDK |
 |----------------------------------------------------------------------------------------------------|-----------|----------------|-----------|
 | [BLIP](models/multimodal/vision-language_model/blip/pytorch)                                       | PyTorch   | COCO           | 3.1.1     |
 | [CLIP](models/multimodal/contrastive_learning/clip/pytorch)                                        | PyTorch   | CIFAR100       | 2.2.0     |
@@ -428,19 +428,19 @@
 
 #### 完形填空
 
-| Model                                    | Framework | Dataset               | IXUCA SDK |
+| Model                                    | Framework | Dataset               | SDK |
 |------------------------------------------|-----------|-----------------------|-----------|
 | [GLM](models/nlp/cloze_test/glm/pytorch) | PyTorch   | GLMForMultiTokenCloze | 2.2.0     |
 
 #### 对话生成
 
-| Model                                             | Framework | Dataset | IXUCA SDK |
+| Model                                             | Framework | Dataset | SDK |
 |---------------------------------------------------|-----------|---------|-----------|
 | [CPM](models/nlp/dialogue_generation/cpm/pytorch) | PyTorch   | STC     | 2.2.0     |
 
 #### 语言建模
 
-| Model                                                                   | Framework         | Dataset            | IXUCA SDK |
+| Model                                                                   | Framework         | Dataset            | SDK |
 |-------------------------------------------------------------------------|-------------------|--------------------|-----------|
 | [BART](models/nlp/language_model/bart_fairseq/pytorch)                  | PyTorch (Fairseq) | RTE                | 3.0.0     |
 | [BERT NER](models/nlp/ner/bert/pytorch)                                 | PyTorch           | CoNLL-2003         | 3.0.0     |
@@ -458,13 +458,13 @@
 
 #### 文本纠错
 
-| Model                                                  | Framework    | Dataset | IXUCA SDK |
+| Model                                                  | Framework    | Dataset | SDK |
 |--------------------------------------------------------|--------------|---------|-----------|
 | [ERNIE](models/nlp/text_correction/ernie/paddlepaddle) | PaddlePaddle | corpus  | 2.3.0     |
 
 #### 翻译
 
-| Model                                                                 | Framework         | Dataset | IXUCA SDK |
+| Model                                                                 | Framework         | Dataset | SDK |
 |-----------------------------------------------------------------------|-------------------|---------|-----------|
 | [Convolutional](models/nlp/translation/convolutional_fairseq/pytorch) | PyTorch (Fairseq) | WMT14   | 3.0.0     |
 | [T5](models/nlp/translation/t5/pytorch)                               | PyTorch           | WMT14   | 2.2.0     |
@@ -473,7 +473,7 @@
 
 ### 强化学习
 
-| Model                                                                     | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                     | Framework    | Dataset     | SDK |
 |---------------------------------------------------------------------------|--------------|-------------|-----------|
 | [DQN](models/reinforcement_learning/q-learning-networks/dqn/paddlepaddle) | PaddlePaddle | CartPole-v0 | 3.1.0     |
 
@@ -481,7 +481,7 @@
 
 #### 语音识别
 
-| Model                                                                                          | Framework       | Dataset     | IXUCA SDK |
+| Model                                                                                          | Framework       | Dataset     | SDK |
 |------------------------------------------------------------------------------------------------|-----------------|-------------|-----------|
 | [Conformer](models/audio/speech_recognition/conformer_wenet/pytorch)                           | PyTorch (WeNet) | AISHELL     | 2.2.0     |
 | [Conformer](models/audio/speech_recognition/conformer/pytorch)                                 | PyTorch         | LibriSpeech | 4.3.0     |
@@ -494,7 +494,7 @@
 
 #### 语音合成
 
-| Model                                                                        | Framework    | Dataset     | IXUCA SDK |
+| Model                                                                        | Framework    | Dataset     | SDK |
 |------------------------------------------------------------------------------|--------------|-------------|-----------|
 | [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/pytorch)           | DeepSpeed    | openslr     | 4.3.0     |
 | [PP-TTS-FastSpeech2](models/audio/speech_synthesis/fastspeech2/paddlepaddle) | PaddlePaddle | CSMSC       | 3.1.0     |
@@ -507,25 +507,25 @@
 
 #### 图机器学习
 
-| Model                                                                       | Framework | Dataset            | IXUCA SDK |
+| Model                                                                       | Framework | Dataset            | SDK |
 |-----------------------------------------------------------------------------|-----------|--------------------|-----------|
 | [Graph WaveNet](models/others/graph_machine_learning/graph_wavenet/pytorch) | PyTorch   | METR-LA & PEMS-BAY | 2.2.0     |
 
 #### 柯尔莫哥洛夫-阿诺德网络（KAN）
 
-| Model                                                       | Framework | Dataset | IXUCA SDK |
+| Model                                                       | Framework | Dataset | SDK |
 |-------------------------------------------------------------|-----------|---------|-----------|
 | [KAN](models/others/kolmogorov_arnold_networks/kan/pytorch) | PyTorch   | -       | 4.1.1     |
 
 #### 模型剪枝
 
-| Model                                                                    | Framework | Dataset      | IXUCA SDK |
+| Model                                                                    | Framework | Dataset      | SDK |
 |--------------------------------------------------------------------------|-----------|--------------|-----------|
 | [Network Slimming](models/others/model_pruning/network-slimming/pytorch) | PyTorch   | CIFAR-10/100 | 3.0.0     |
 
 #### 推荐系统
 
-| Model                                                                    | Framework    | Dataset         | IXUCA SDK |
+| Model                                                                    | Framework    | Dataset         | SDK |
 |--------------------------------------------------------------------------|--------------|-----------------|-----------|
 | [DeepFM](models/others/recommendation_systems/deepfm/paddlepaddle)       | PaddlePaddle | Criteo_Terabyte | 2.3.0     |
 | [DLRM](models/others/recommendation_systems/dlrm/pytorch)                | PyTorch      | Criteo_Terabyte | 2.2.0     |
