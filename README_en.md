@@ -19,78 +19,78 @@
 
 ### LLM (Large Language Model)
 
-| Model                                                          | Framework          | Dataset/Weight           | SDK |
-|----------------------------------------------------------------|--------------------|--------------------------|-----------|
-| [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | baichuan2-7b-base        | 3.4.0     |
-| [Bloom-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | school_math_0.25M        | 3.4.0     |
-| [ChatGLM-6B](models/nlp/llm/chatglm-6b/pytorch)                | DeepSpeed          | ADGEN & chatglm-6b       | 3.1.0     |
-| [ChatGLM2-6B SFT](models/nlp/llm/chatglm2-6b-sft/pytorch)      | DeepSpeed          | ADGEN & chatglm2-6b      | 3.4.0     |
-| [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | ADGEN & chatglm3-6b      | 4.2.0     |
-| [DeepSeekMoE](models/nlp/llm/deepseek-moe/pytorch)             | ColossalAI         | deepseek-moe-16b-base    | 4.2.0     |
-| [DeepSeek-LLM-7B](models/nlp/llm/deepseek-llm-7b/verl)         | verl               | deepseek-llm-7b-chat     | 4.3.0     |
-| [DeepSeek-V3 Pretrain](models/nlp/llm/deepseek-v3/megatron-lm)       | Megatron-LM        | DeepSeek-V3              | 5.0.0     |
-| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/megatron-bridge) | Megatron-Bridge    | DeepSeek-V4-Flash        | 5.0.0     |
-| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/llamafactory) | LLaMA-Factory      | DeepSeek-V4-Flash        | 5.0.0     |
-| [GLM-4](models/nlp/llm/glm-4/pytorch)                          | Torchrun           | glm-4-9b-chat            | 4.2.0     |
-| [GLM-4.7 SFT](models/nlp/llm/glm-4.7/llamafactory)               | LLaMA-Factory      | GLM-4.7-Flash            | 5.0.0     |
-| [Gemma-2-2B-IT](models/nlp/llm/gemma-2-2b-it/verl)             | verl               | gemma-2-2b-it            | 4.3.0     |
-| [Llama-7B](models/nlp/llm/llama-7b/pytorch)                    | ColossalAI         | llama-7b-hf              | 3.1.0     |
-| [Llama2-7B](models/nlp/llm/llama2-7b/pytorch)                  | Megatron-DeepSpeed | Bookcorpus               | 3.1.0     |
-| [Llama2-7B RMF](models/nlp/llm/llama2-7b_reward_sft/pytorch)   | DeepSpeed          | Dahoas/rm-static         | 3.1.1     |
-| [Llama2-7B RLHF](models/nlp/llm/llama2-7b_rlhf/pytorch)        | Megatron-DeepSpeed | llama2-7b&tiny-llama     | 3.4.0     |
-| [Llama2-7B SFT](models/nlp/llm/llama2-7b_sft/pytorch)          | Megatron-DeepSpeed | GPT Small-117M           | 3.1.1     |
-| [Llama2-13B](models/nlp/llm/llama2-13b/pytorch)                | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Llama2-34B](models/nlp/llm/llama2-34b/pytorch)                | Megatron-DeepSpeed | Bookcorpus               | 3.4.0     |
-| [Llama3-8B](models/nlp/llm/llama3_8b/pytorch)                  | Megatron-DeepSpeed | Bookcorpus               | 4.2.0     |
-| [Llama3-8B](models/nlp/llm/llama3_8b/megatron-lm)              | Megatron-LM        | GPT Small-117M           | 4.3.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b_sft/pytorch)          | ColossalAI         | school_math_0.25M        | 4.2.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Meta-Llama-3-8B          | 4.3.0     |
-| [Llama3-8B PPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B DPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B KTO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | Llama-3-8b-sft-mixture   | 4.2.0     |
-| [Llama3-8B DPO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Full SFT](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B KTO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Pretrain](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B Reward](models/nlp/llm/llama3_8b/llamafactory)      | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Llama3-8B SFT](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | Meta-Llama-3-8B-Instruct | 4.3.0     |
-| [Mamba-2](models/nlp/llm/mamba-2/pytorch)                      | Megatron-LM        | GPT Small-117M           | 4.1.1     |
-| [MiniCPM](models/nlp/llm/minicpm/pytorch)                      | DeepSpeed          | MiniCPM-2B-sft-bf16      | 4.2.0     |
-| [Mixtral 8x7B](models/nlp/llm/mixtral/pytorch)                 | Megatron-LM        | GPT Small-117M           | 4.2.0     |
-| [Mixtral 8x7B](models/nlp/llm/mixtral/openrlhf)                | OpenRLHF           | Mixtral-8x7B-v0.1        | 4.3.0     |
-| [Phi-3](models/nlp/llm/phi-3/pytorch)                          | Torchrun           | Phi-3-mini-4k-instruct   | 4.2.0     |
-| [QWen-7B](models/nlp/llm/qwen-7b/pytorch)                      | Firefly            | qwen-7b                  | 3.4.0     |
-| [QWen1.5-7B](models/nlp/llm/qwen1.5-7b/pytorch)                | Firefly            | school_math              | 4.2.0     |
-| [QWen1.5-14B](models/nlp/llm/qwen1.5-14b/pytorch)              | Firefly            | school_math              | 4.2.0     |
-| [Qwen2-7B](models/nlp/llm/qwen2-7b/verl)                       | verl               | qwen2-7b                 | 4.3.0     |
-| [Qwen2.5-7B SFT](models/nlp/llm/qwen2.5-7b/pytorch)            | LLaMA-Factory      | qwen2.5-7b               | 4.2.0     |
-| [Qwen2.5-7B SWIFT](models/nlp/llm/qwen2.5-7b/ms-swift)         | SWIFT              | qwen2.5-7b               | 5.0.0     |
-| [Qwen2.5-1.5B verl](models/nlp/llm/qwen2.5-1.5b/verl)          | verl               | qwen2.5-1.5b             | 4.2.0     |
-| [Qwen2.5-7B verl](models/nlp/llm/qwen2.5-7b/verl)              | verl               | qwen2.5-7b               | 4.2.0     |
-| [Qwen2.5-3B](models/nlp/llm/qwen2.5-3b/pytorch)                | ColossalAI         | qwen2.5-3b               | 4.3.0     |
-| [Qwen3-0.6B SFT](models/nlp/llm/qwen3/loongforge)              | LoongForge         | Qwen3-0.6B               | 4.4.0     |
-| [Qwen3-0.6B Pretrain](models/nlp/llm/qwen3/loongforge)         | LoongForge         | Qwen3-0.6B               | 4.4.0     |
-| [Qwen3-4B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | Qwen3-4B                 | 4.4.0     |
-| [Qwen3-4B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | Qwen3-4B                 | 4.4.0     |
-| [Qwen3-8B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | Qwen3-8B                 | 4.4.0     |
-| [Qwen3-8B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | Qwen3-8B                 | 4.4.0     |
-| [Qwen3-32B Pretrain](models/nlp/llm/qwen3-32b/megatron-lm)     | Megatron-LM        | Qwen3-32B                | dev-only  |
-| [Qwen3.5-35B-A3B Pretrain](models/nlp/llm/qwen3.5-35b-a3b/megatron-lm) | Megatron-LM        | Qwen3.5-35B-A3B          | dev-only  |
-| [Qwen3.5-35B-A3B GRPO (verl)](models/nlp/llm/qwen3.5-35b-a3b/verl) | verl               | Qwen3.5-35B-A3B          | 5.0.0     |
-| [Qwen3-4B Full SFT](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B SFT](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B DPO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B KTO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B Pretrain](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B Reward](models/nlp/llm/qwen3-4b/llamafactory)        | LLaMA-Factory      | Qwen3-4B-Instruct-2507   | 4.4.0     |
-| [Qwen3-4B SWIFT](models/nlp/llm/qwen3-4b/ms-swift)             | SWIFT              | Qwen3-4B-Base            | 5.0.0     |
-| [Qwen3-8B](models/nlp/llm/qwen3-8b/verl)                       | verl               | qwen3-8b                 | 4.3.0     |
-| [Qwen3-8B Full SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
-| [Qwen3-8B LoRA SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | Qwen3-8B                 | dev-only  |
-| [Yi-6B](models/nlp/llm/yi-6b/pytorch)                          | DeepSpeed          | Yi-6B                    | 4.2.0     |
-| [Yi-1.5-6B](models/nlp/llm/yi-1.5-6b/pytorch)                  | DeepSpeed          | Yi-1.5-6B                | 4.2.0     |
-| [Yi-VL-6B](models/nlp/llm/yi-vl-6b/pytorch)                    | LLaMA-Factory      | Yi-VL-6B-hf              | 4.2.0     |
+| Model                                                          | Framework          | SDK |
+|----------------------------------------------------------------|--------------------|-----------|
+| [Aquila2-34B](models/nlp/llm/aquila2-34b/pytorch)              | Megatron-DeepSpeed | 3.4.0     |
+| [Baichuan2-7B](models/nlp/llm/baichuan2-7b/pytorch)            | DeepSpeed          | 3.4.0     |
+| [Bloom-7B1](models/nlp/llm/bloom-7b1/pytorch)                  | Firefly            | 3.4.0     |
+| [ChatGLM-6B](models/nlp/llm/chatglm-6b/pytorch)                | DeepSpeed          | 3.1.0     |
+| [ChatGLM2-6B SFT](models/nlp/llm/chatglm2-6b-sft/pytorch)      | DeepSpeed          | 3.4.0     |
+| [ChatGLM3-6B](models/nlp/llm/chatglm3-6b/pytorch)              | DeepSpeed          | 4.2.0     |
+| [DeepSeekMoE](models/nlp/llm/deepseek-moe/pytorch)             | ColossalAI         | 4.2.0     |
+| [DeepSeek-LLM-7B](models/nlp/llm/deepseek-llm-7b/verl)         | verl               | 4.3.0     |
+| [DeepSeek-V3 Pretrain](models/nlp/llm/deepseek-v3/megatron-lm)       | Megatron-LM        | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/megatron-bridge) | Megatron-Bridge    | 5.0.0     |
+| [DeepSeek-V4-Flash SFT](models/nlp/llm/deepseek-v4-flash/llamafactory) | LLaMA-Factory      | 5.0.0     |
+| [GLM-4](models/nlp/llm/glm-4/pytorch)                          | Torchrun           | 4.2.0     |
+| [GLM-4.7 SFT](models/nlp/llm/glm-4.7/llamafactory)               | LLaMA-Factory      | 5.0.0     |
+| [Gemma-2-2B-IT](models/nlp/llm/gemma-2-2b-it/verl)             | verl               | 4.3.0     |
+| [Llama-7B](models/nlp/llm/llama-7b/pytorch)                    | ColossalAI         | 3.1.0     |
+| [Llama2-7B](models/nlp/llm/llama2-7b/pytorch)                  | Megatron-DeepSpeed | 3.1.0     |
+| [Llama2-7B RMF](models/nlp/llm/llama2-7b_reward_sft/pytorch)   | DeepSpeed          | 3.1.1     |
+| [Llama2-7B RLHF](models/nlp/llm/llama2-7b_rlhf/pytorch)        | Megatron-DeepSpeed | 3.4.0     |
+| [Llama2-7B SFT](models/nlp/llm/llama2-7b_sft/pytorch)          | Megatron-DeepSpeed | 3.1.1     |
+| [Llama2-13B](models/nlp/llm/llama2-13b/pytorch)                | Megatron-DeepSpeed | 3.4.0     |
+| [Llama2-34B](models/nlp/llm/llama2-34b/pytorch)                | Megatron-DeepSpeed | 3.4.0     |
+| [Llama3-8B](models/nlp/llm/llama3_8b/pytorch)                  | Megatron-DeepSpeed | 4.2.0     |
+| [Llama3-8B](models/nlp/llm/llama3_8b/megatron-lm)              | Megatron-LM        | 4.3.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b_sft/pytorch)          | ColossalAI         | 4.2.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.3.0     |
+| [Llama3-8B PPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B DPO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B KTO](models/nlp/llm/llama3_8b/openrlhf)             | OpenRLHF           | 4.2.0     |
+| [Llama3-8B DPO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Full SFT](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B KTO](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Pretrain](models/nlp/llm/llama3_8b/llamafactory)    | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B Reward](models/nlp/llm/llama3_8b/llamafactory)      | LLaMA-Factory      | 4.3.0     |
+| [Llama3-8B SFT](models/nlp/llm/llama3_8b/llamafactory)         | LLaMA-Factory      | 4.3.0     |
+| [Mamba-2](models/nlp/llm/mamba-2/pytorch)                      | Megatron-LM        | 4.1.1     |
+| [MiniCPM](models/nlp/llm/minicpm/pytorch)                      | DeepSpeed          | 4.2.0     |
+| [Mixtral 8x7B](models/nlp/llm/mixtral/pytorch)                 | Megatron-LM        | 4.2.0     |
+| [Mixtral 8x7B](models/nlp/llm/mixtral/openrlhf)                | OpenRLHF           | 4.3.0     |
+| [Phi-3](models/nlp/llm/phi-3/pytorch)                          | Torchrun           | 4.2.0     |
+| [Qwen-7B](models/nlp/llm/qwen-7b/pytorch)                      | Firefly            | 3.4.0     |
+| [Qwen1.5-7B](models/nlp/llm/qwen1.5-7b/pytorch)                | Firefly            | 4.2.0     |
+| [Qwen1.5-14B](models/nlp/llm/qwen1.5-14b/pytorch)              | Firefly            | 4.2.0     |
+| [Qwen2-7B](models/nlp/llm/qwen2-7b/verl)                       | verl               | 4.3.0     |
+| [Qwen2.5-7B SFT](models/nlp/llm/qwen2.5-7b/pytorch)            | LLaMA-Factory      | 4.2.0     |
+| [Qwen2.5-7B SWIFT](models/nlp/llm/qwen2.5-7b/ms-swift)         | SWIFT              | 5.0.0     |
+| [Qwen2.5-1.5B verl](models/nlp/llm/qwen2.5-1.5b/verl)          | verl               | 4.2.0     |
+| [Qwen2.5-7B verl](models/nlp/llm/qwen2.5-7b/verl)              | verl               | 4.2.0     |
+| [Qwen2.5-3B](models/nlp/llm/qwen2.5-3b/pytorch)                | ColossalAI         | 4.3.0     |
+| [Qwen3-0.6B SFT](models/nlp/llm/qwen3/loongforge)              | LoongForge         | 4.4.0     |
+| [Qwen3-0.6B Pretrain](models/nlp/llm/qwen3/loongforge)         | LoongForge         | 4.4.0     |
+| [Qwen3-4B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | 4.4.0     |
+| [Qwen3-4B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | 4.4.0     |
+| [Qwen3-8B SFT](models/nlp/llm/qwen3/loongforge)                | LoongForge         | 4.4.0     |
+| [Qwen3-8B Pretrain](models/nlp/llm/qwen3/loongforge)           | LoongForge         | 4.4.0     |
+| [Qwen3-32B Pretrain](models/nlp/llm/qwen3-32b/megatron-lm)     | Megatron-LM        | dev-only  |
+| [Qwen3.5-35B-A3B Pretrain](models/nlp/llm/qwen3.5-35b-a3b/megatron-lm) | Megatron-LM        | dev-only  |
+| [Qwen3.5-35B-A3B GRPO (verl)](models/nlp/llm/qwen3.5-35b-a3b/verl) | verl               | 5.0.0     |
+| [Qwen3-4B Full SFT](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B SFT](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B DPO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B KTO](models/nlp/llm/qwen3-4b/llamafactory)           | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B Pretrain](models/nlp/llm/qwen3-4b/llamafactory)      | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B Reward](models/nlp/llm/qwen3-4b/llamafactory)        | LLaMA-Factory      | 4.4.0     |
+| [Qwen3-4B SWIFT](models/nlp/llm/qwen3-4b/ms-swift)             | SWIFT              | 5.0.0     |
+| [Qwen3-8B](models/nlp/llm/qwen3-8b/verl)                       | verl               | 4.3.0     |
+| [Qwen3-8B Full SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | dev-only  |
+| [Qwen3-8B LoRA SFT](models/nlp/llm/qwen3-8b/llamafactory)      | LLaMA-Factory      | dev-only  |
+| [Yi-6B](models/nlp/llm/yi-6b/pytorch)                          | DeepSpeed          | 4.2.0     |
+| [Yi-1.5-6B](models/nlp/llm/yi-1.5-6b/pytorch)                  | DeepSpeed          | 4.2.0     |
+| [Yi-VL-6B](models/nlp/llm/yi-vl-6b/pytorch)                    | LLaMA-Factory      | 4.2.0     |
 
 ### Computer Vision
 
@@ -349,7 +349,7 @@
 | [ENet](models/cv/semantic_segmentation/enet/pytorch)                        | PyTorch      | COCO           | 2.2.0     |
 | [ERFNet](models/cv/semantic_segmentation/erfnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
 | [ESPNet](models/cv/semantic_segmentation/espnet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
-| [FastFCN](models/cv/semantic_segmentation/fastfcn/paddlepaddle)             | PyTorch      | ADE20K         | 3.1.0     |
+| [FastFCN](models/cv/semantic_segmentation/fastfcn/paddlepaddle)             | PaddlePaddle | ADE20K         | 3.1.0     |
 | [FastSCNN](models/cv/semantic_segmentation/fastscnn/pytorch)                | PyTorch      | COCO           | 2.2.0     |
 | [FCN](models/cv/semantic_segmentation/fcn/pytorch)                          | PyTorch      | COCO           | 2.2.0     |
 | [FPENet](models/cv/semantic_segmentation/fpenet/pytorch)                    | PyTorch      | COCO           | 2.2.0     |
@@ -450,7 +450,7 @@
 | [BERT Pretraining](models/nlp/language_model/bert/tensorflow)           | TensorFlow        | MNLI               | 3.0.0     |
 | [BERT Pretraining](models/nlp/language_model/bert/mindspore)            | MindSpore         | SQuAD              | 3.0.0     |
 | [BERT Text Classification](models/nlp/text_classification/bert/pytorch) | PyTorch           | GLUE               | 3.0.0     |
-| [BERT Text Summerization](models/nlp/text_summarisation/bert/pytorch)   | PyTorch           | cnn_dailymail      | 3.0.0     |
+| [BERT Text Summarization](models/nlp/text_summarisation/bert/pytorch)   | PyTorch           | cnn_dailymail      | 3.0.0     |
 | [BERT Question Answering](models/nlp/question_answering/bert/pytorch)   | PyTorch           | SQuAD              | 3.0.0     |
 | [GPT2-Medium-EN](models/nlp/llm/gpt2-medium-en/paddlepaddle)            | PaddlePaddle      | SST-2              | 3.1.0     |
 | [RoBERTa](models/nlp/language_model/roberta_fairseq/pytorch)            | PyTorch (Fairseq) | RTE                | 3.0.0     |
@@ -496,7 +496,7 @@
 
 | Model                                                                        | Framework    | Dataset     | SDK |
 |------------------------------------------------------------------------------|--------------|-------------|-----------|
-| [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/pytorch)           | DeepSpeed    | openslr     | 4.3.0     |
+| [CosyVoice2-0.5B](models/audio/speech_synthesis/cosyvoice/deepspeed)         | DeepSpeed    | openslr     | 4.3.0     |
 | [PP-TTS-FastSpeech2](models/audio/speech_synthesis/fastspeech2/paddlepaddle) | PaddlePaddle | CSMSC       | 3.1.0     |
 | [PP-TTS-HiFiGAN](models/audio/speech_synthesis/hifigan/paddlepaddle)         | PaddlePaddle | CSMSC       | 3.1.0     |
 | [Tacotron2](models/audio/speech_synthesis/tacotron2/pytorch)                 | PyTorch      | LJSpeech    | 2.2.0     |
