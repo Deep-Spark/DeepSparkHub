@@ -7,7 +7,7 @@
 
 本项目采用基于发布年月的版本号命名策略，格式为 YY.MM，发布节奏为按季度发布，一般在每年的 3/6/9/12 月发布正式版本，版本号对应为 YY.03/YY.06/YY.09/YY.12。已发布版本与 IXUCA SDK 关联关系如下表所示：
 
-| Release Date | Release Version | IXUCA SDK |
+| Release Date | Release Version | SDK |
 |--------------|-----------------|-----------|
 | Dec 2026     | 26.12           | v5.0.0    |
 | Sep 2026     | 26.09           | v5.0.0    |
