@@ -83,7 +83,7 @@ DeepSparkHub 26.12 对应天数软件栈 5.0.0 版本。
 
 感谢以下社区贡献者
 
-Junhao.Zhang，yicuixi，majorli6，honglyua。
+Junhao.Zhang，Zupeng.Chen，majorli6，honglyua。
 
 欢迎以任何形式为 DeepSparkHub 项目贡献。
 
