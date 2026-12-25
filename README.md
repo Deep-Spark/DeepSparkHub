@@ -13,7 +13,7 @@
 </div>
 <br>
 
-`DeepSparkHub` 是天数智芯开源的训练、微调模型示例库，精选数百个主流算法与模型，覆盖大语言模型（LLM）、计算机视觉（CV）、多模态、自然语言处理（NLP）、语音、强化学习及推荐系统等领域，兼容 `PyTorch`、`TensorFlow`、`PaddlePaddle` 及 `Megatron-LM`、`DeepSpeed`、`LLaMA-Factory`、`verl` 等主流训练与微调框架，提供开箱即用的训练实践与工具支持。
+`DeepSparkHub` 是天数智芯开源的小模型训练，大模型预训练、微调及强化学习示例库，精选数百个主流算法与模型，覆盖大语言模型（LLM）、计算机视觉（CV）、多模态、自然语言处理（NLP）、语音、强化学习及推荐系统等领域，兼容 `PyTorch`、`TensorFlow`、`PaddlePaddle` 及 `Megatron-LM`、`DeepSpeed`、`LLaMA-Factory`、`verl` 等主流训练与微调框架，提供开箱即用的训练实践与工具支持。
 
 ## 模型库
 

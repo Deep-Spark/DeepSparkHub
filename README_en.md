@@ -13,7 +13,7 @@
 </div>
 <br>
 
-`DeepSparkHub` is an open-source Modelzoo of training and fine-tuning model examples from Iluvatar CoreX, featuring hundreds of mainstream algorithms and models covering large language models (LLM), computer vision (CV), multimodal, natural language processing (NLP), speech, reinforcement learning, recommendation systems, and more. It is compatible with mainstream training and fine-tuning frameworks such as `PyTorch`, `TensorFlow`, `PaddlePaddle`, `Megatron-LM`, `DeepSpeed`, `LLaMA-Factory`, and `verl`, providing ready-to-use training practices and tool support.
+`DeepSparkHub` is an open-source ModelZoo from Iluvatar CoreX for small model training as well as large model pretraining, fine-tuning, and reinforcement learning, featuring hundreds of mainstream algorithms and models covering large language models (LLM), computer vision (CV), multimodal, natural language processing (NLP), speech, reinforcement learning, recommendation systems, and more. It is compatible with mainstream training and fine-tuning frameworks such as `PyTorch`, `TensorFlow`, `PaddlePaddle`, `Megatron-LM`, `DeepSpeed`, `LLaMA-Factory`, and `verl`, providing ready-to-use training practices and tool support.
 
 ## ModelZoo
 
