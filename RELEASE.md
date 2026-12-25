@@ -9,6 +9,7 @@
 
 | Release Date | Release Version | IXUCA SDK |
 |--------------|-----------------|-----------|
+| Dec 2026     | 26.12           | v5.0.0    |
 | Jun 2026     | 26.09           | v5.0.0    |
 | Jun 2026     | 26.06           | v4.4.0    |
 | Mar 2026     | 26.03           | v4.4.0    |
@@ -27,6 +28,64 @@
 | Dec 2022     | 22.12           | v2.3.0    |
 
 ## Release Notes
+
+### DeepSparkHub 26.12
+
+#### 模型与算法
+
+* 新增了 16 个大模型训练微调示例，使用了 [Megatron-LM](https://github.com/NVIDIA/Megatron-LM)、[Megatron-Bridge](https://github.com/NVIDIA-NeMo/Megatron-Bridge)、[LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) 和 [verl](https://github.com/volcengine/verl) 工具箱
+
+<table>
+    <tr align="left"><th colspan=5>LLM</th></tr>
+    <tr>
+        <td>Llama2-13B Pretrain (Megatron-LM)</td>
+        <td>Qwen2.5-7B Pretrain (Megatron-LM)</td>
+        <td>Qwen3-32B Pretrain (Megatron-LM)</td>
+    </tr>
+    <tr>
+        <td>Qwen3.5-35B-A3B Pretrain (Megatron-LM)</td>
+        <td>DeepSeek-V3-Base Pretrain (Megatron-LM)</td>
+        <td>DeepSeek-V4-Flash SFT (Megatron-Bridge)</td>
+    </tr>
+    <tr>
+        <td>Qwen3-8B-Base SFT (LLaMA-Factory)</td>
+        <td>Qwen3-VL-8B-Instruct SFT (LLaMA-Factory)</td>
+        <td>Qwen2.5-Omni-3B SFT (LLaMA-Factory)</td>
+    </tr>
+    <tr>
+        <td>Qwen3.8-27B SFT (LLaMA-Factory)</td>
+        <td>DeepSeek-V4-Flash SFT (LLaMA-Factory)</td>
+        <td>ERNIE SFT (LLaMA-Factory)</td>
+    </tr>
+    <tr>
+        <td>Hy3 SFT (LLaMA-Factory)</td>
+        <td>GLM-4.7 SFT (LLaMA-Factory)</td>
+        <td>Qwen3-8B GRPO (verl)</td>
+    </tr>
+    <tr>
+        <td>Qwen3.5-35B-A3B GRPO (verl)</td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
+
+#### 修复更新
+
+* 更新了 Qwen3 系列模型的支持环境信息至 IXUCA SDK 5.0.0 / Release 26.12
+* 修复了 huggingface_hub 无 cached_download 接口时 diffusers 导入失败的问题
+* 修复了 CI 初始化脚本安装 numactl 前未刷新 apt 列表的问题
+
+#### 版本关联
+
+DeepSparkHub 26.12 对应天数软件栈 5.0.0 版本。
+
+#### 贡献者
+
+感谢以下社区贡献者
+
+Junhao.Zhang，yicuixi，majorli6，honglyua。
+
+欢迎以任何形式为 DeepSparkHub 项目贡献。
 
 ### DeepSparkHub 26.09
 
